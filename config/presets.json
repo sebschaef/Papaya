@@ -1,6 +1,6 @@
 {
   "presetSchemaVersion": 4,
-  "presetConfigurationVersion": 25,
+  "presetConfigurationVersion": 26,
   "platforms": [
     {
       "key": "and",
@@ -2046,6 +2046,9 @@
         },
         {
           "type": "xcz"
+        },
+        {
+          "type": "nup"
         }
       ],
       "scraperPlatformId": {
@@ -9409,6 +9412,16 @@
       }
     },
     {
+      "packageName": "dev.bananative.android",
+      "name": "Peanuts Native",
+      "supportedPlatforms": [
+        "ns"
+      ],
+      "launchConfiguration": {
+        "explicitActivity": "dev.bananative.android.Launch"
+      }
+    },
+    {
       "packageName": "net.rpcs3",
       "name": "RPCS3",
       "supportedPlatforms": [
@@ -9835,6 +9848,24 @@
         "esDe": {
           "label": "EmuCoreV (Standalone)"
         }
+      }
+    },
+    {
+      "packageName": "org.vita3kplus.emulator",
+      "name": "Vita3K+",
+      "supportedPlatforms": [
+        "psv"
+      ],
+      "launchConfiguration": {
+        "explicitActivity": "org.vita3k.emulator.Emulator",
+        "action": "LAUNCH_%1$id",
+        "launchById": true,
+        "additionalParameters": [
+          {
+            "key": "AppStartParameters",
+            "stringValue": "-r,%1$id"
+          }
+        ]
       }
     },
     {
