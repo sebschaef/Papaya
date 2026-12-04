@@ -1,6 +1,6 @@
 {
   "presetSchemaVersion": 4,
-  "presetConfigurationVersion": 26,
+  "presetConfigurationVersion": 27,
   "platforms": [
     {
       "key": "and",
@@ -9413,13 +9413,21 @@
     },
     {
       "packageName": "dev.bananative.android",
-      "name": "Peanuts Native",
+      "name": "Peanuts Native (Deprecated)",
       "supportedPlatforms": [
         "ns"
       ],
       "launchConfiguration": {
         "explicitActivity": "dev.bananative.android.Launch"
-      }
+      },
+      "flag": "deprecated"
+    },
+    {
+      "packageName": "dev.nxnative.android.peanuts",
+      "name": "Peanuts Native",
+      "supportedPlatforms": [
+        "ns"
+      ]
     },
     {
       "packageName": "net.rpcs3",
