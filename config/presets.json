@@ -1,6 +1,6 @@
 {
-  "presetSchemaVersion": 4,
-  "presetConfigurationVersion": 27,
+  "presetSchemaVersion": 5,
+  "presetConfigurationVersion": 28,
   "platforms": [
     {
       "key": "and",
@@ -10,7 +10,9 @@
       "scraperPlatformId": {
         "igdb": "34",
         "rawg": "21",
-        "tgdb": "4916"
+        "tgdb": "4916",
+        "ss": "63",
+        "iidb": "android"
       },
       "references": {
         "esDe": {
@@ -44,7 +46,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "50",
-        "tgdb": "25"
+        "tgdb": "25",
+        "ss": "29",
+        "iidb": "3do"
       },
       "references": {
         "esDe": {
@@ -123,7 +127,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "16",
-        "tgdb": "4911"
+        "tgdb": "4911",
+        "ss": "64",
+        "iidb": "amiga"
       },
       "references": {
         "esDe": {
@@ -202,7 +208,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "16",
-        "tgdb": "4911"
+        "tgdb": "4911",
+        "ss": "64",
+        "iidb": "amiga1200"
       },
       "references": {
         "esDe": {
@@ -281,7 +289,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "16",
-        "tgdb": "4911"
+        "tgdb": "4911",
+        "ss": "64",
+        "iidb": "amiga600"
       },
       "references": {
         "esDe": {
@@ -360,7 +370,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "114",
-        "tgdb": "4947"
+        "tgdb": "4947",
+        "ss": "130",
+        "iidb": "amigacd32"
       },
       "references": {
         "esDe": {
@@ -406,7 +418,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "25",
-        "tgdb": "4914"
+        "tgdb": "4914",
+        "ss": "65",
+        "iidb": "amstradcpc"
       },
       "references": {
         "esDe": {
@@ -443,7 +457,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "52",
-        "tgdb": "23"
+        "tgdb": "23",
+        "ss": "75",
+        "iidb": "arcade"
       },
       "references": {
         "esDe": {
@@ -463,6 +479,10 @@
           "type": "arduboy"
         }
       ],
+      "scraperPlatformId": {
+        "ss": "263",
+        "iidb": "arduboy"
+      },
       "references": {
         "esDe": {
           "path": "arduboy"
@@ -489,7 +509,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "59",
-        "tgdb": "22"
+        "tgdb": "22",
+        "ss": "26",
+        "iidb": "atari2600"
       },
       "references": {
         "esDe": {
@@ -544,7 +566,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "66",
-        "tgdb": "26"
+        "tgdb": "26",
+        "ss": "40",
+        "iidb": "atari5200"
       },
       "references": {
         "esDe": {
@@ -572,7 +596,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "60",
-        "tgdb": "27"
+        "tgdb": "27",
+        "ss": "41",
+        "iidb": "atari7800"
       },
       "references": {
         "esDe": {
@@ -621,7 +647,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "62",
-        "tgdb": "28"
+        "tgdb": "28",
+        "ss": "27",
+        "iidb": "atarijaguar"
       },
       "references": {
         "esDe": {
@@ -652,7 +680,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "61",
-        "tgdb": "4924"
+        "tgdb": "4924",
+        "ss": "28",
+        "iidb": "atarilynx"
       },
       "references": {
         "esDe": {
@@ -689,7 +719,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "63",
-        "tgdb": "4937"
+        "tgdb": "4937",
+        "ss": "42",
+        "iidb": "atarist"
       },
       "references": {
         "esDe": {
@@ -819,7 +851,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "15",
-        "tgdb": "40"
+        "tgdb": "40",
+        "ss": "66",
+        "iidb": "c64"
       },
       "references": {
         "esDe": {
@@ -841,7 +875,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "52",
-        "tgdb": "23"
+        "tgdb": "23",
+        "ss": "75",
+        "iidb": "cps"
       },
       "references": {
         "esDe": {
@@ -912,7 +948,9 @@
       "scraperPlatformId": {
         "igdb": "6",
         "rawg": "4",
-        "tgdb": "1"
+        "tgdb": "1",
+        "ss": "135",
+        "iidb": "dos"
       },
       "references": {
         "esDe": {
@@ -967,7 +1005,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "23",
-        "tgdb": "16"
+        "tgdb": "16",
+        "ss": "23",
+        "iidb": "dreamcast"
       },
       "references": {
         "esDe": {
@@ -1004,7 +1044,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "18",
-        "tgdb": "7"
+        "tgdb": "7",
+        "ss": "3",
+        "iidb": "nes"
       },
       "references": {
         "esDe": {
@@ -1029,7 +1071,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "79",
-        "tgdb": "24"
+        "tgdb": "24",
+        "ss": "142",
+        "iidb": "neogeo"
       },
       "references": {
         "esDe": {
@@ -1058,6 +1102,10 @@
           ]
         }
       ],
+      "scraperPlatformId": {
+        "ss": "234",
+        "iidb": "pico8"
+      },
       "references": {
         "esDe": {
           "path": "pico8"
@@ -1105,7 +1153,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "86",
-        "tgdb": "34"
+        "tgdb": "34",
+        "ss": "31",
+        "iidb": "pcengine"
       },
       "references": {
         "esDe": {
@@ -1148,7 +1198,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "35",
-        "tgdb": "20"
+        "tgdb": "20",
+        "ss": "21",
+        "iidb": "gamegear"
       },
       "references": {
         "esDe": {
@@ -1221,7 +1273,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "64",
-        "tgdb": "35"
+        "tgdb": "35",
+        "ss": "2",
+        "iidb": "mastersystem"
       },
       "references": {
         "esDe": {
@@ -1282,7 +1336,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "29",
-        "tgdb": "36"
+        "tgdb": "36",
+        "ss": "1",
+        "iidb": "megadrive"
       },
       "references": {
         "esDe": {
@@ -1322,7 +1378,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "32",
-        "tgdb": "17"
+        "tgdb": "17",
+        "ss": "22",
+        "iidb": "saturn"
       },
       "references": {
         "esDe": {
@@ -1389,7 +1447,8 @@
       ],
       "scraperPlatformId": {
         "igdb": "78",
-        "tgdb": "21"
+        "tgdb": "21",
+        "iidb": "segacd"
       },
       "references": {
         "esDe": {
@@ -1436,7 +1495,9 @@
       "scraperPlatformId": {
         "igdb": "33",
         "rawg": "26",
-        "tgdb": "4"
+        "tgdb": "4",
+        "ss": "9",
+        "iidb": "gb"
       },
       "references": {
         "esDe": {
@@ -1482,7 +1543,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "22",
-        "tgdb": "41"
+        "tgdb": "41",
+        "ss": "10",
+        "iidb": "gbc"
       },
       "references": {
         "esDe": {
@@ -1532,7 +1595,9 @@
       "scraperPlatformId": {
         "igdb": "24",
         "rawg": "24",
-        "tgdb": "5"
+        "tgdb": "5",
+        "ss": "12",
+        "iidb": "gba"
       },
       "references": {
         "esDe": {
@@ -1561,7 +1626,9 @@
       "scraperPlatformId": {
         "igdb": "20",
         "rawg": "9",
-        "tgdb": "8"
+        "tgdb": "8",
+        "ss": "15",
+        "iidb": "nds"
       },
       "references": {
         "esDe": {
@@ -1617,7 +1684,9 @@
       "scraperPlatformId": {
         "igdb": "37",
         "rawg": "8",
-        "tgdb": "4912"
+        "tgdb": "4912",
+        "ss": "17",
+        "iidb": "n3ds"
       },
       "references": {
         "esDe": {
@@ -1665,7 +1734,9 @@
       "scraperPlatformId": {
         "igdb": "7",
         "rawg": "27",
-        "tgdb": "10"
+        "tgdb": "10",
+        "ss": "57",
+        "iidb": "psx"
       },
       "references": {
         "esDe": {
@@ -1712,7 +1783,9 @@
       "scraperPlatformId": {
         "igdb": "8",
         "rawg": "15",
-        "tgdb": "11"
+        "tgdb": "11",
+        "ss": "58",
+        "iidb": "ps2"
       },
       "references": {
         "esDe": {
@@ -1760,7 +1833,9 @@
       "scraperPlatformId": {
         "igdb": "9",
         "rawg": "16",
-        "tgdb": "12"
+        "tgdb": "12",
+        "ss": "59",
+        "iidb": "ps3"
       },
       "references": {
         "esDe": {
@@ -1805,7 +1880,9 @@
       "scraperPlatformId": {
         "igdb": "38",
         "rawg": "17",
-        "tgdb": "13"
+        "tgdb": "13",
+        "ss": "61",
+        "iidb": "psp"
       },
       "references": {
         "esDe": {
@@ -1846,7 +1923,9 @@
       "scraperPlatformId": {
         "igdb": "46",
         "rawg": "19",
-        "tgdb": "39"
+        "tgdb": "39",
+        "ss": "62",
+        "iidb": "psvita"
       },
       "references": {
         "esDe": {
@@ -1890,7 +1969,9 @@
       "scraperPlatformId": {
         "igdb": "4",
         "rawg": "83",
-        "tgdb": "3"
+        "tgdb": "3",
+        "ss": "14",
+        "iidb": "n64"
       },
       "references": {
         "esDe": {
@@ -1934,7 +2015,9 @@
       "scraperPlatformId": {
         "igdb": "21",
         "rawg": "105",
-        "tgdb": "2"
+        "tgdb": "2",
+        "ss": "13",
+        "iidb": "gc"
       },
       "references": {
         "esDe": {
@@ -1975,7 +2058,9 @@
       "scraperPlatformId": {
         "igdb": "5",
         "rawg": "11",
-        "tgdb": "9"
+        "tgdb": "9",
+        "ss": "16",
+        "iidb": "wii"
       },
       "references": {
         "esDe": {
@@ -2013,7 +2098,9 @@
       "scraperPlatformId": {
         "igdb": "41",
         "rawg": "10",
-        "tgdb": "38"
+        "tgdb": "38",
+        "ss": "18",
+        "iidb": "wiiu"
       },
       "references": {
         "esDe": {
@@ -2054,7 +2141,9 @@
       "scraperPlatformId": {
         "igdb": "130",
         "rawg": "7",
-        "tgdb": "4971"
+        "tgdb": "4971",
+        "ss": "225",
+        "iidb": "switch"
       },
       "references": {
         "esDe": {
@@ -2116,7 +2205,9 @@
       "scraperPlatformId": {
         "igdb": "19",
         "rawg": "79",
-        "tgdb": "6"
+        "tgdb": "6",
+        "ss": "4",
+        "iidb": "snes"
       },
       "references": {
         "esDe": {
@@ -2142,7 +2233,9 @@
       "scraperPlatformId": {
         "igdb": "6",
         "rawg": "4",
-        "tgdb": "1"
+        "tgdb": "1",
+        "ss": "123",
+        "iidb": "scummvm"
       },
       "references": {
         "esDe": {
@@ -2174,6 +2267,10 @@
           "idBy": "content"
         },
         {
+          "type": "xbox",
+          "idBy": "content"
+        },
+        {
           "type": "pcgame",
           "idBy": "content"
         },
@@ -2196,7 +2293,9 @@
       "scraperPlatformId": {
         "igdb": "6",
         "rawg": "4",
-        "tgdb": "1"
+        "tgdb": "1",
+        "ss": "138",
+        "iidb": "windows"
       },
       "references": {
         "esDe": {
@@ -2218,7 +2317,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "11",
-        "tgdb": "14"
+        "tgdb": "14",
+        "ss": "32",
+        "iidb": "xbox"
       },
       "references": {
         "esDe": {
@@ -2243,7 +2344,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "12",
-        "tgdb": "15"
+        "tgdb": "15",
+        "ss": "33",
+        "iidb": "xbox360"
       },
       "references": {
         "esDe": {
@@ -2274,7 +2377,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "57",
-        "tgdb": "4925"
+        "tgdb": "4925",
+        "ss": "45",
+        "iidb": "wonderswan"
       },
       "references": {
         "esDe": {
@@ -2320,7 +2425,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "27",
-        "tgdb": "4929"
+        "tgdb": "4929",
+        "ss": "113",
+        "iidb": "msx"
       },
       "references": {
         "esDe": {
@@ -2348,7 +2455,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "119",
-        "tgdb": "4922"
+        "tgdb": "4922",
+        "ss": "25",
+        "iidb": "ngp"
       },
       "references": {
         "esDe": {
@@ -2371,6 +2480,9 @@
           "type": "swf"
         }
       ],
+      "scraperPlatformId": {
+        "iidb": "flash"
+      },
       "references": {
         "esDe": {
           "path": "flash"
@@ -2400,7 +2512,9 @@
       ],
       "scraperPlatformId": {
         "igdb": "87",
-        "tgdb": "4918"
+        "tgdb": "4918",
+        "ss": "11",
+        "iidb": "virtualboy"
       },
       "references": {
         "esDe": {
@@ -2413,6 +2527,7 @@
     {
       "packageName": "xyz.aethersx2.android",
       "name": "AetherSX2 / NetherSX2",
+      "recommended": true,
       "supportedPlatforms": [
         "ps2"
       ],
@@ -2484,6 +2599,7 @@
     {
       "packageName": "org.scummvm.scummvm",
       "name": "ScummVM",
+      "recommended": true,
       "supportedPlatforms": [
         "scm"
       ],
@@ -2507,11 +2623,13 @@
     {
       "packageName": "org.ppsspp.ppssppgold",
       "name": "PPSSPP Gold",
+      "recommended": true,
       "supportedPlatforms": [
         "psp"
       ],
       "launchConfiguration": {
-        "explicitActivity": "org.ppsspp.ppsspp.PpssppActivity"
+        "explicitActivity": "org.ppsspp.ppsspp.PpssppActivity",
+        "intentFlags": "resume"
       },
       "references": {
         "esDe": {
@@ -2528,11 +2646,13 @@
     {
       "packageName": "org.ppsspp.ppsspp",
       "name": "PPSSPP",
+      "recommended": true,
       "supportedPlatforms": [
         "psp"
       ],
       "launchConfiguration": {
-        "explicitActivity": "org.ppsspp.ppsspp.PpssppActivity"
+        "explicitActivity": "org.ppsspp.ppsspp.PpssppActivity",
+        "intentFlags": "resume"
       },
       "references": {
         "esDe": {
@@ -9223,6 +9343,7 @@
     {
       "packageName": "org.dolphinemu.dolphinemu",
       "name": "Dolphin",
+      "recommended": true,
       "supportedPlatforms": [
         "gc",
         "wii"
@@ -9304,6 +9425,7 @@
     {
       "packageName": "dev.eden.eden_emulator",
       "name": "Eden",
+      "recommended": true,
       "supportedPlatforms": [
         "ns"
       ],
@@ -9425,6 +9547,7 @@
     {
       "packageName": "dev.nxnative.android.peanuts",
       "name": "Peanuts Native",
+      "recommended": true,
       "supportedPlatforms": [
         "ns"
       ]
@@ -10015,6 +10138,7 @@
     {
       "packageName": "com.github.stenzek.duckstation",
       "name": "DuckStation",
+      "recommended": true,
       "supportedPlatforms": [
         "psx"
       ],
@@ -10118,6 +10242,7 @@
     {
       "packageName": "com.ludashi.benchmark",
       "name": "Winlator Ludashi",
+      "recommended": true,
       "supportedPlatforms": [
         "win"
       ],
@@ -10142,6 +10267,7 @@
     {
       "packageName": "it.dbtecno.pizzaboygba",
       "name": "Pizza Boy A Basic",
+      "recommended": true,
       "supportedPlatforms": [
         "gba"
       ],
@@ -10164,6 +10290,7 @@
     {
       "packageName": "it.dbtecno.pizzaboygbapro",
       "name": "Pizza Boy A Pro",
+      "recommended": true,
       "supportedPlatforms": [
         "gba"
       ],
@@ -10341,6 +10468,7 @@
     {
       "packageName": "app.gamenative",
       "name": "GameNative (Steam)",
+      "recommended": true,
       "supportedPlatforms": [
         "win"
       ],
@@ -10363,6 +10491,7 @@
     {
       "packageName": "app.gamenative",
       "name": "GameNative (GOG)",
+      "recommended": true,
       "core": "gog",
       "supportedPlatforms": [
         "win"
@@ -10392,6 +10521,7 @@
     {
       "packageName": "app.gamenative",
       "name": "GameNative (Epic)",
+      "recommended": true,
       "core": "epic",
       "supportedPlatforms": [
         "win"
@@ -10421,6 +10551,7 @@
     {
       "packageName": "app.gamenative",
       "name": "GameNative (Custom)",
+      "recommended": true,
       "core": "custom",
       "supportedPlatforms": [
         "win"
@@ -10570,6 +10701,7 @@
     {
       "packageName": "com.droiddeck.launcher",
       "name": "DroidDeck",
+      "recommended": true,
       "supportedPlatforms": [
         "win"
       ],
@@ -10705,6 +10837,7 @@
     {
       "packageName": "come.nanodata.armsx2",
       "name": "ARMSX2",
+      "recommended": true,
       "supportedPlatforms": [
         "ps2"
       ],
@@ -10741,6 +10874,7 @@
     {
       "packageName": "com.armsx2",
       "name": "ARMSX2 (Refresh)",
+      "recommended": true,
       "supportedPlatforms": [
         "ps2"
       ],
@@ -10978,6 +11112,7 @@
     {
       "packageName": "io.navivani.swiff",
       "name": "Swiff",
+      "recommended": true,
       "supportedPlatforms": [
         "fla"
       ],

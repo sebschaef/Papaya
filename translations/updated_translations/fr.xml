@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Onboarding -->
+    <string name="onboarding_theme_option_switchy_description">Ambiance console portable</string>
+
+    <!-- Switchy - Home -->
+    <string name="switchy_home_show_more">Afficher plus</string>
+    <string name="switchy_home_all_apps_content_description">Toutes les apps</string>
+
+    <!-- Platform configuration - Emulator apps selection step -->
+    <string name="platform_configuration_emulator_apps_selection_label_recommended_emulator_app">Recommandé</string>
+
+    <!-- Platform configuration - Emulator import tips step -->
+    <string name="platform_configuration_emulator_import_tips_title">Conseils d\'importation</string>
+    <string name="platform_configuration_emulator_import_tips_description">Bon à savoir avant d\'ajouter tes jeux</string>
+    <string name="platform_configuration_emulator_import_tips_gamenative_title">Exporte d\'abord tes jeux depuis GameNative</string>
+    <string name="platform_configuration_emulator_import_tips_gamenative_description">Papaya trouve tes jeux GameNative grâce à de petits fichiers d\'exportation que GameNative crée pour chaque jeu.\n\nTous les jeux (recommandé) : Dans GameNative, va dans [Settings] > [Interface] > [Frontend Sync] et choisis un dossier pour chaque boutique que tu utilises (Steam, Epic Games, GOG). GameNative y garde ensuite automatiquement à jour un fichier pour chaque jeu installé.\n\nJeux individuels : Ouvre le menu du jeu dans GameNative et sélectionne [Export for frontend].\n\nÀ l\'étape suivante, ajoute le ou les dossiers contenant les fichiers .steam, .epic et .gog exportés.</string>
+    <string name="platform_configuration_emulator_import_tips_droiddeck_title">Exporte d\'abord tes jeux depuis DroidDeck</string>
+    <string name="platform_configuration_emulator_import_tips_droiddeck_description">Papaya trouve tes jeux DroidDeck grâce à de petits fichiers de jeu que DroidDeck crée pour chaque jeu.\n\nTous les jeux (recommandé) : Dans DroidDeck, ouvre ta [Library], appuie sur [Frontend files] en haut et sélectionne [Sync all game files to folder]. Choisis un dossier, et DroidDeck y garde automatiquement à jour un fichier pour chaque jeu.\n\nJeux individuels : Ouvre un jeu dans DroidDeck, appuie sur [Shortcut] et sélectionne [Export game file].\n\nÀ l\'étape suivante, ajoute le dossier contenant les fichiers .steam, .epic, .gog, .xbox et .pcgame exportés.</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_title">Ajoute d\'abord tes jeux dans ScummVM</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_description">ScummVM ne peut lancer depuis Papaya que les jeux que tu as ajoutés dans l\'app ScummVM.\n\n1. Dans ScummVM, appuie sur [Add Game] et sélectionne le dossier de chaque jeu.\n2. Ouvre les options du jeu dans ScummVM et note son ID, p. ex. \"sky\". ScummVM y ajoute parfois un numéro, p. ex. \"sky-1\". Utilise toujours l\'ID exact affiché dans l\'app.\n3. Dans ton dossier de jeux, crée un fichier texte portant le nom du jeu avec l\'extension .scummvm, p. ex. \"Beneath a Steel Sky.scummvm\", qui contient uniquement l\'ID.\n\nÀ l\'étape suivante, ajoute le dossier contenant tes fichiers .scummvm.</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_retroarch_title">Crée un fichier .scummvm pour chaque jeu</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_retroarch_description">Le core ScummVM lance les jeux grâce à de petits fichiers .scummvm.\n\nGarde chaque jeu dans son propre dossier. Dans chaque dossier de jeu, crée un fichier texte avec l\'extension .scummvm qui contient uniquement le nom court du jeu, p. ex. \"sky.scummvm\" contenant \"sky\". Tu trouveras les noms courts dans la liste de compatibilité sur scummvm.org.\n\nÀ l\'étape suivante, ajoute le dossier contenant tes dossiers de jeux.</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_title">Installe d\'abord tes jeux dans Vita3K</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_description">Vita3K ne peut lancer depuis Papaya que les jeux installés dans l\'app Vita3K.\n\n1. Installe tes jeux dans Vita3K et assure-toi qu\'ils s\'y lancent.\n2. Note le Title ID de chaque jeu dans la liste de jeux de Vita3K, p. ex. \"PCSF00007\".\n3. Crée un fichier texte portant le nom du jeu avec l\'extension .psvita, p. ex. \"WipEout 2048.psvita\", qui contient uniquement le Title ID.\n\nAstuce : Des fichiers .psvita prêts à l\'emploi pour la plupart des jeux sont disponibles dans la section \"Vita3K frontend support\" du wiki Retroid Pocket 5 sur GitHub.\n\nÀ l\'étape suivante, ajoute le dossier contenant tes fichiers .psvita.</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_folder_title">Ou : Ajoute directement tes dossiers de jeux Vita3K</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_folder_description">Au lieu de créer des fichiers .psvita, Papaya peut aussi lire directement les jeux installés dans Vita3K, à condition que Vita3K les conserve dans un dossier auquel tu as accès.\n\n1. Dans Vita3K, va dans [Settings] > [Emulator] > [Emulated System Storage Folder] et choisis un dossier dans le stockage de ton appareil, p. ex. \"Vita3K\". Si tu as déjà installé des jeux, déplace manuellement tes données Vita3K existantes vers le nouveau dossier.\n2. Installe tes jeux dans Vita3K. Chaque jeu obtient son propre dossier, nommé d\'après son Title ID et contenant un fichier eboot.bin.\n\nÀ l\'étape suivante, ajoute le dossier \"ux0/app\" situé dans le dossier de stockage que tu as choisi.</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_cmod_title">Exporte d\'abord tes raccourcis Winlator</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_cmod_description">Papaya lance tes jeux grâce aux raccourcis que tu as créés dans Winlator.\n\n1. Facultatif : Dans Winlator, va dans [Settings] et règle [Frontend Export Path] sur le dossier que tu veux utiliser. Par défaut, les raccourcis sont exportés vers \"Downloads/Winlator/Frontend\".\n2. Va dans [Shortcuts], ouvre le menu du raccourci d\'un jeu et sélectionne [Export for Frontend]. Répète l\'opération pour chaque jeu.\n\nÀ l\'étape suivante, ajoute le dossier contenant les fichiers .desktop exportés.</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_ludashi_title">Exporte d\'abord tes raccourcis Winlator</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_ludashi_description">Papaya lance tes jeux grâce aux raccourcis que tu as créés dans Winlator Ludashi.\n\n1. Facultatif : Dans Winlator Ludashi, va dans [Settings] et règle [Shortcut Export Path] sur le dossier que tu veux utiliser. Par défaut, les raccourcis sont exportés vers \"Winlator/Shortcuts\" dans le stockage de ton appareil.\n2. Va dans [Shortcuts], ouvre le menu du raccourci d\'un jeu et sélectionne [Export]. Répète l\'opération pour chaque jeu.\n\nÀ l\'étape suivante, ajoute le dossier contenant les fichiers .desktop exportés.</string>
+    <string name="platform_configuration_emulator_import_tips_bannerhub_title">Exporte d\'abord tes jeux depuis BannerHub</string>
+    <string name="platform_configuration_emulator_import_tips_bannerhub_description">Papaya trouve tes jeux BannerHub grâce à de petits fichiers de jeu que BannerHub peut créer pour chaque jeu.\n\n1. Dans BannerHub, ouvre le menu d\'un jeu, va dans ses paramètres de jeu PC et sélectionne [Frontend Export].\n2. Choisis [ES-DE] comme frontend. BannerHub enregistre le fichier dans \"Downloads/bannerhub/frontend/ES-DE\". Répète l\'opération pour chaque jeu.\n\nÀ l\'étape suivante, ajoute ce dossier. Les jeux du catalogue Steam nécessitent la variante \"Steam game\" de BannerHub, les jeux importés la variante \"Local game\".</string>
+    <string name="platform_configuration_emulator_import_tips_gamehub_lite_title">Crée un fichier de jeu pour chaque jeu</string>
+    <string name="platform_configuration_emulator_import_tips_gamehub_lite_description">GameHub Lite ne peut pas exporter de jeux pour d\'autres launchers. Tu dois donc créer pour chaque jeu un petit fichier texte qui contient uniquement son ID.\n\nJeux Steam : Crée un fichier comme \"Broforce.steamappid\" qui contient le Steam app ID du jeu, p. ex. \"274190\". Tu trouveras l\'ID dans l\'URL de la page du jeu sur la boutique Steam.\n\nJeux locaux : GameHub Lite affiche l\'ID de chaque jeu local et te permet de le copier. Crée un fichier comme \"My Game.localgameid\" qui contient cet ID.\n\nAssure-toi que les fichiers ne contiennent ni espaces ni sauts de ligne superflus. À l\'étape suivante, ajoute le dossier contenant ces fichiers.</string>
+
+    <!-- Settings - Appearance - Apps - App icon -->
+    <string name="settings_appearance_app_icon_preview_adaptive_label">Adaptative</string>
+    <string name="settings_appearance_app_icon_preview_non_adaptive_label">Non adaptative</string>
+    <string name="settings_appearance_app_icon_setting_non_adaptive_shape_title">Ajouter une forme aux icônes non adaptatives</string>
+
+    <!-- Settings - Appearance - General -->
+    <string name="settings_appearance_general_setting_game_backgrounds_title">Arrière-plans des jeux</string>
+    <string name="settings_appearance_general_setting_platform_backgrounds_title">Arrière-plans des plateformes</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_dimmed">Assombris</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_not_dimmed">Non assombris</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_disabled">Désactivés</string>
+
+    <!-- Settings - Sounds -->
+    <string name="settings_sounds_setting_enabled_title">Activer les sons</string>
+    <string name="settings_sounds_effects_title">Effets sonores</string>
+    <string name="settings_sounds_effect_navigation_title">Navigation</string>
+    <string name="settings_sounds_effect_select_title">Sélectionner</string>
+    <string name="settings_sounds_effect_back_title">Retour</string>
+    <string name="settings_sounds_effect_launch_title">Lancer</string>
+    <string name="settings_sounds_effect_warning_title">Avertissement</string>
+    <string name="settings_sounds_effect_background_title">Son de fond</string>
+    <string name="settings_sounds_effect_option_default">Par défaut</string>
+    <string name="settings_sounds_effect_option_none">Aucun</string>
+
+    <!-- Settings - Sounds - Sound effect -->
+    <string name="settings_sound_effect_setting_play_title">Écouter le son</string>
+    <string name="settings_sound_effect_setting_volume_title">Volume</string>
+    <string name="settings_sound_effect_sound_title">Son</string>
+    <string name="settings_sound_effect_setting_default_sound_title">Son par défaut</string>
+    <string name="settings_sound_effect_setting_no_sound_title">Aucun son</string>
+    <string name="settings_sound_effect_setting_custom_sound_title">Choisir un fichier audio</string>
+    <string name="settings_sound_effect_duration">%1$.1f s</string> <!-- Duration in seconds: "0.4 s" -->
+    <string name="settings_sound_effect_error_too_large">Le fichier sélectionné est trop volumineux (max. %1$d Mo). Choisis-en un autre.</string>
+    <string name="settings_sound_effect_error_not_playable">Le fichier sélectionné ne peut pas être lu. Choisis-en un autre.</string>
+
+    <!-- Settings - Appearance - Layout-->
+    <string name="settings_appearance_layout_menu_gallery_general_display_sorting">Afficher l\'option de tri</string>
+
+    <!-- Settings - Appearance - Background -->
+    <string name="settings_appearance_background_animation_symbols">Symboles</string>
+    <string name="settings_appearance_background_animation_platforms">Plateformes</string>
+
+    <!-- Settings - Scrapers -->
+    <string name="settings_scrapers_label_missing_account">Nécessite un compte</string>
+
+    <!-- Settings - Scraper options -->
+    <string name="settings_scraper_options_setting_account_label">Compte</string>
+    <string name="settings_scraper_options_setting_iidb_cover_type_option_icon">Icône</string>
+
+    <!-- Settings - Scraper API key -->
+    <string name="settings_scraper_account_title">Compte %1$s</string>
+    <string name="settings_scraper_account_username_hint">Nom d\'utilisateur</string>
+    <string name="settings_scraper_account_password_hint">Mot de passe</string>
+    <string name="settings_scraper_account_test_idle_label">Une fois enregistré, tu verras ici si tes identifiants sont valides.</string>
+    <string name="settings_scraper_account_test_success_label">✅ Connexion réussie ! Tes identifiants sont valides et ont été sauvegardés avec succès.</string>
+    <string name="settings_scraper_account_test_failure_wrong_credentials_label">❌ Échec de la connexion. Vérifie ton nom d\'utilisateur et ton mot de passe. Les identifiants saisis ont quand même été sauvegardés.</string>
+    <string name="settings_scraper_account_test_failure_no_internet_connection_label">⚠️ Pas de connexion Internet. Tes identifiants ont été sauvegardés avec succès mais n\'ont pas pu être vérifiés.</string>
+    <string name="settings_scraper_account_test_failure_unrelated_connection_label">⚠️ La requête de test a échoué pour une raison sans rapport. Tes identifiants ont été sauvegardés avec succès mais n\'ont pas pu être vérifiés.</string>
+</resources>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Onboarding -->
+    <string name="onboarding_theme_option_switchy_description">Nuansa handheld</string>
+
+    <!-- Switchy - Home -->
+    <string name="switchy_home_show_more">Tampilkan lebih banyak</string>
+    <string name="switchy_home_all_apps_content_description">Semua aplikasi</string>
+
+    <!-- Platform configuration - Emulator apps selection step -->
+    <string name="platform_configuration_emulator_apps_selection_label_recommended_emulator_app">Direkomendasikan</string>
+
+    <!-- Platform configuration - Emulator import tips step -->
+    <string name="platform_configuration_emulator_import_tips_title">Tips impor</string>
+    <string name="platform_configuration_emulator_import_tips_description">Hal yang perlu diketahui sebelum menambahkan game kamu</string>
+    <string name="platform_configuration_emulator_import_tips_gamenative_title">Ekspor dulu game kamu dari GameNative</string>
+    <string name="platform_configuration_emulator_import_tips_gamenative_description">Papaya menemukan game GameNative kamu lewat file ekspor kecil yang dibuat GameNative untuk setiap game.\n\nSemua game (direkomendasikan): Di GameNative, buka [Settings] > [Interface] > [Frontend Sync] dan pilih folder untuk setiap toko yang kamu pakai (Steam, Epic Games, GOG). GameNative akan otomatis memperbarui satu file untuk setiap game yang terpasang di folder itu.\n\nGame satuan: Buka menu game di GameNative dan pilih [Export for frontend].\n\nDi langkah berikutnya, tambahkan folder yang berisi file .steam, .epic, dan .gog hasil ekspor.</string>
+    <string name="platform_configuration_emulator_import_tips_droiddeck_title">Ekspor dulu game kamu dari DroidDeck</string>
+    <string name="platform_configuration_emulator_import_tips_droiddeck_description">Papaya menemukan game DroidDeck kamu lewat file game kecil yang dibuat DroidDeck untuk setiap game.\n\nSemua game (direkomendasikan): Di DroidDeck, buka [Library], ketuk [Frontend files] di bagian atas, lalu pilih [Sync all game files to folder]. Pilih folder, dan DroidDeck akan otomatis memperbarui satu file untuk setiap game di dalamnya.\n\nGame satuan: Buka game di DroidDeck, ketuk [Shortcut], lalu pilih [Export game file].\n\nDi langkah berikutnya, tambahkan folder yang berisi file .steam, .epic, .gog, .xbox, dan .pcgame hasil ekspor.</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_title">Tambahkan dulu game kamu di ScummVM</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_description">ScummVM hanya bisa menjalankan game dari Papaya yang sudah kamu tambahkan di aplikasi ScummVM.\n\n1. Di ScummVM, ketuk [Add Game] dan pilih folder setiap game.\n2. Buka opsi game di ScummVM dan catat ID-nya, mis. \"sky\". Kadang ScummVM menambahkan angka, mis. \"sky-1\". Selalu gunakan ID yang persis seperti di aplikasi.\n3. Di folder game kamu, buat file teks dengan nama game dan ekstensi .scummvm, mis. \"Beneath a Steel Sky.scummvm\", yang hanya berisi ID tersebut.\n\nDi langkah berikutnya, tambahkan folder yang berisi file .scummvm kamu.</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_retroarch_title">Buat file .scummvm untuk setiap game</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_retroarch_description">Core ScummVM menjalankan game lewat file .scummvm kecil.\n\nSimpan setiap game di foldernya sendiri. Di setiap folder game, buat file teks berekstensi .scummvm yang hanya berisi nama pendek game, mis. \"sky.scummvm\" yang berisi \"sky\". Kamu bisa menemukan nama pendeknya di daftar kompatibilitas di scummvm.org.\n\nDi langkah berikutnya, tambahkan folder yang berisi folder-folder game kamu.</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_title">Pasang dulu game kamu di Vita3K</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_description">Vita3K hanya bisa menjalankan game dari Papaya yang sudah terpasang di aplikasi Vita3K.\n\n1. Pasang game kamu di Vita3K dan pastikan game bisa berjalan di sana.\n2. Catat Title ID setiap game dari daftar game Vita3K, mis. \"PCSF00007\".\n3. Buat file teks dengan nama game dan ekstensi .psvita, mis. \"WipEout 2048.psvita\", yang hanya berisi Title ID tersebut.\n\nTips: File .psvita siap pakai untuk sebagian besar game tersedia di bagian \"Vita3K frontend support\" pada wiki Retroid Pocket 5 di GitHub.\n\nDi langkah berikutnya, tambahkan folder yang berisi file .psvita kamu.</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_folder_title">Atau: Tambahkan langsung folder game Vita3K kamu</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_folder_description">Selain lewat file .psvita, Papaya juga bisa langsung membaca game yang terpasang di Vita3K, asalkan Vita3K menyimpannya di folder yang bisa kamu akses.\n\n1. Di Vita3K, buka [Settings] > [Emulator] > [Emulated System Storage Folder] dan pilih folder di penyimpanan perangkat kamu, mis. \"Vita3K\". Kalau kamu sudah memasang game, pindahkan data Vita3K yang ada ke folder baru secara manual.\n2. Pasang game kamu di Vita3K. Setiap game punya folder sendiri yang dinamai sesuai Title ID-nya dan berisi file eboot.bin.\n\nDi langkah berikutnya, tambahkan folder \"ux0/app\" di dalam folder penyimpanan yang kamu pilih.</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_cmod_title">Ekspor dulu pintasan Winlator kamu</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_cmod_description">Papaya menjalankan game kamu lewat pintasan yang kamu buat di Winlator.\n\n1. Opsional: Di Winlator, buka [Settings] dan atur [Frontend Export Path] ke folder yang ingin kamu pakai. Secara bawaan, pintasan diekspor ke \"Downloads/Winlator/Frontend\".\n2. Buka [Shortcuts], buka menu pintasan game, lalu pilih [Export for Frontend]. Ulangi untuk setiap game.\n\nDi langkah berikutnya, tambahkan folder yang berisi file .desktop hasil ekspor.</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_ludashi_title">Ekspor dulu pintasan Winlator kamu</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_ludashi_description">Papaya menjalankan game kamu lewat pintasan yang kamu buat di Winlator Ludashi.\n\n1. Opsional: Di Winlator Ludashi, buka [Settings] dan atur [Shortcut Export Path] ke folder yang ingin kamu pakai. Secara bawaan, pintasan diekspor ke \"Winlator/Shortcuts\" di penyimpanan perangkat kamu.\n2. Buka [Shortcuts], buka menu pintasan game, lalu pilih [Export]. Ulangi untuk setiap game.\n\nDi langkah berikutnya, tambahkan folder yang berisi file .desktop hasil ekspor.</string>
+    <string name="platform_configuration_emulator_import_tips_bannerhub_title">Ekspor dulu game kamu dari BannerHub</string>
+    <string name="platform_configuration_emulator_import_tips_bannerhub_description">Papaya menemukan game BannerHub kamu lewat file game kecil yang bisa dibuat BannerHub untuk setiap game.\n\n1. Di BannerHub, buka menu game, masuk ke pengaturan game PC-nya, lalu pilih [Frontend Export].\n2. Pilih [ES-DE] sebagai frontend. BannerHub menyimpan file ke \"Downloads/bannerhub/frontend/ES-DE\". Ulangi untuk setiap game.\n\nDi langkah berikutnya, tambahkan folder ini. Game dari katalog Steam membutuhkan varian BannerHub \"Steam game\", sedangkan game yang diimpor membutuhkan varian \"Local game\".</string>
+    <string name="platform_configuration_emulator_import_tips_gamehub_lite_title">Buat file game untuk setiap game</string>
+    <string name="platform_configuration_emulator_import_tips_gamehub_lite_description">GameHub Lite tidak bisa mengekspor game untuk launcher lain, jadi kamu perlu membuat file teks kecil untuk setiap game yang hanya berisi ID-nya.\n\nGame Steam: Buat file seperti \"Broforce.steamappid\" yang berisi Steam app ID game tersebut, mis. \"274190\". Kamu bisa menemukan ID-nya di URL halaman game di toko Steam.\n\nGame lokal: GameHub Lite menampilkan ID setiap game lokal dan kamu bisa menyalinnya. Buat file seperti \"My Game.localgameid\" yang berisi ID ini.\n\nPastikan file tidak berisi spasi atau baris baru tambahan. Di langkah berikutnya, tambahkan folder yang berisi file-file ini.</string>
+
+    <!-- Settings - Appearance - Apps - App icon -->
+    <string name="settings_appearance_app_icon_preview_adaptive_label">Adaptif</string>
+    <string name="settings_appearance_app_icon_preview_non_adaptive_label">Non-adaptif</string>
+    <string name="settings_appearance_app_icon_setting_non_adaptive_shape_title">Tambahkan bentuk ke ikon non-adaptif</string>
+
+    <!-- Settings - Appearance - General -->
+    <string name="settings_appearance_general_setting_game_backgrounds_title">Latar belakang game</string>
+    <string name="settings_appearance_general_setting_platform_backgrounds_title">Latar belakang platform</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_dimmed">Diredupkan</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_not_dimmed">Tidak diredupkan</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_disabled">Nonaktif</string>
+
+    <!-- Settings - Sounds -->
+    <string name="settings_sounds_setting_enabled_title">Aktifkan suara</string>
+    <string name="settings_sounds_effects_title">Efek suara</string>
+    <string name="settings_sounds_effect_navigation_title">Navigasi</string>
+    <string name="settings_sounds_effect_select_title">Pilih</string>
+    <string name="settings_sounds_effect_back_title">Kembali</string>
+    <string name="settings_sounds_effect_launch_title">Jalankan</string>
+    <string name="settings_sounds_effect_warning_title">Peringatan</string>
+    <string name="settings_sounds_effect_background_title">Suara latar</string>
+    <string name="settings_sounds_effect_option_default">Bawaan</string>
+    <string name="settings_sounds_effect_option_none">Tidak ada</string>
+
+    <!-- Settings - Sounds - Sound effect -->
+    <string name="settings_sound_effect_setting_play_title">Putar suara</string>
+    <string name="settings_sound_effect_setting_volume_title">Volume</string>
+    <string name="settings_sound_effect_sound_title">Suara</string>
+    <string name="settings_sound_effect_setting_default_sound_title">Suara bawaan</string>
+    <string name="settings_sound_effect_setting_no_sound_title">Tanpa suara</string>
+    <string name="settings_sound_effect_setting_custom_sound_title">Pilih file suara</string>
+    <string name="settings_sound_effect_duration">%1$.1f dtk</string> <!-- Duration in seconds: "0.4 s" -->
+    <string name="settings_sound_effect_error_too_large">File yang dipilih terlalu besar (maks. %1$d MB). Silakan pilih file lain.</string>
+    <string name="settings_sound_effect_error_not_playable">File yang dipilih tidak dapat diputar. Silakan pilih file lain.</string>
+
+    <!-- Settings - Appearance - Layout-->
+    <string name="settings_appearance_layout_menu_gallery_general_display_sorting">Tampilkan opsi pengurutan</string>
+
+    <!-- Settings - Appearance - Background -->
+    <string name="settings_appearance_background_animation_symbols">Simbol</string>
+    <string name="settings_appearance_background_animation_platforms">Platform</string>
+
+    <!-- Settings - Scrapers -->
+    <string name="settings_scrapers_label_missing_account">Butuh akun</string>
+
+    <!-- Settings - Scraper options -->
+    <string name="settings_scraper_options_setting_account_label">Akun</string>
+    <string name="settings_scraper_options_setting_iidb_cover_type_option_icon">Ikon</string>
+
+    <!-- Settings - Scraper API key -->
+    <string name="settings_scraper_account_title">Akun %1$s</string>
+    <string name="settings_scraper_account_username_hint">Nama pengguna</string>
+    <string name="settings_scraper_account_password_hint">Kata sandi</string>
+    <string name="settings_scraper_account_test_idle_label">Setelah disimpan, kamu akan melihat di sini apakah data login kamu valid.</string>
+    <string name="settings_scraper_account_test_success_label">✅ Login berhasil! Data akun kamu valid dan berhasil disimpan.</string>
+    <string name="settings_scraper_account_test_failure_wrong_credentials_label">❌ Login gagal. Periksa nama pengguna dan kata sandi kamu. Data yang dimasukkan tetap disimpan.</string>
+    <string name="settings_scraper_account_test_failure_no_internet_connection_label">⚠️ Tidak ada koneksi internet. Data akun kamu berhasil disimpan, tetapi tidak dapat diverifikasi.</string>
+    <string name="settings_scraper_account_test_failure_unrelated_connection_label">⚠️ Permintaan uji gagal karena alasan lain. Data akun kamu berhasil disimpan, tetapi tidak dapat diverifikasi.</string>
+</resources>
