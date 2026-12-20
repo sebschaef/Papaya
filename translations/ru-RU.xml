@@ -25,6 +25,7 @@
     <string name="onboarding_theme_option_gallery_description">Геймпад + Сенсор</string>
     <string name="onboarding_theme_option_deckish_description">В стиле TV</string>
     <string name="onboarding_theme_option_xmb_description">Ощущение PSP</string>
+    <string name="onboarding_theme_option_switchy_description">Ощущение портативной консоли</string>
     <string name="onboarding_collection_setup_title">Начните свою коллекцию игр</string>
     <string name="onboarding_collection_setup_subtitle">Вы всегда можете добавить новые игры и платформы позже.</string>
     <string name="onboarding_collection_setup_option_quick_start">Быстрый старт</string>
@@ -110,6 +111,10 @@
     <string name="xmb_settings_option_settings_title">Настройки Papaya</string>
     <string name="xmb_search_option_new_search_title">Новый поиск</string>
 
+    <!-- Switchy - Home -->
+    <string name="switchy_home_show_more">Показать ещё</string>
+    <string name="switchy_home_all_apps_content_description">Все приложения</string>
+
     <!-- Platform configuration - Key hints -->
     <string name="platform_configuration_key_hints_next_step">Следующий шаг</string>
     <string name="platform_configuration_key_hints_previous_step_done">Предыдущий шаг / Готово</string>
@@ -152,11 +157,36 @@
     <string name="platform_configuration_emulator_apps_selection_tip_box_title">Не можете найти ваше приложение эмулятора в списке?</string>
     <string name="platform_configuration_emulator_apps_selection_tip_box_description">К сожалению, это означает, что эмулятор не поддерживается из коробки.\nОднако вы можете добавить конфигурацию самостоятельно в [Настройки] > [Расширенные] > [Настраиваемые приложения эмуляторов] > [Создать].</string>
     <string name="platform_configuration_emulator_apps_selection_label_custom_emulator_app">@string/common_custom</string>
+    <string name="platform_configuration_emulator_apps_selection_label_recommended_emulator_app">Рекомендуется</string>
     <string name="platform_configuration_emulator_apps_selection_label_emulator_app_installed">Установлено</string>
     <string name="platform_configuration_emulator_apps_selection_label_emulator_app_not_installed">Не установлено</string>
     <string name="platform_configuration_emulator_apps_selection_label_emulator_app_get_on_play_store">Получить в Google Play</string>
     <string name="platform_configuration_emulator_apps_selection_error_dialog_title">Приложение эмулятора не установлено</string>
     <string name="platform_configuration_emulator_apps_selection_error_dialog_text">Пожалуйста, загрузите и установите приложение эмулятора, чтобы выбрать его здесь.</string>
+
+    <!-- Platform configuration - Emulator import tips step -->
+    <string name="platform_configuration_emulator_import_tips_title">Советы по импорту</string>
+    <string name="platform_configuration_emulator_import_tips_description">Полезно знать перед добавлением игр</string>
+    <string name="platform_configuration_emulator_import_tips_gamenative_title">Сначала экспортируйте игры из GameNative</string>
+    <string name="platform_configuration_emulator_import_tips_gamenative_description">Papaya находит ваши игры из GameNative по небольшим файлам экспорта, которые GameNative создаёт для каждой игры.\n\nВсе игры (рекомендуется): В GameNative перейдите в [Settings] > [Interface] > [Frontend Sync] и выберите папку для каждого магазина, которым вы пользуетесь (Steam, Epic Games, GOG). После этого GameNative будет автоматически поддерживать в этой папке актуальный файл для каждой установленной игры.\n\nОтдельные игры: Откройте меню игры в GameNative и выберите [Export for frontend].\n\nНа следующем шаге добавьте папку (или папки) с экспортированными файлами .steam, .epic и .gog.</string>
+    <string name="platform_configuration_emulator_import_tips_droiddeck_title">Сначала экспортируйте игры из DroidDeck</string>
+    <string name="platform_configuration_emulator_import_tips_droiddeck_description">Papaya находит ваши игры из DroidDeck по небольшим файлам игр, которые DroidDeck создаёт для каждой игры.\n\nВсе игры (рекомендуется): В DroidDeck откройте [Library], нажмите [Frontend files] вверху и выберите [Sync all game files to folder]. Выберите папку, и DroidDeck будет автоматически поддерживать в ней актуальный файл для каждой игры.\n\nОтдельные игры: Откройте игру в DroidDeck, нажмите [Shortcut] и выберите [Export game file].\n\nНа следующем шаге добавьте папку с экспортированными файлами .steam, .epic, .gog, .xbox и .pcgame.</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_title">Сначала добавьте игры в ScummVM</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_description">ScummVM может запускать из Papaya только те игры, которые вы добавили в приложении ScummVM.\n\n1. В ScummVM нажмите [Add Game] и выберите папку каждой игры.\n2. Откройте параметры игры в ScummVM и запишите её ID, например \"sky\". Иногда ScummVM добавляет к нему номер, например \"sky-1\". Всегда используйте именно тот ID, который показан в приложении.\n3. В папке с играми создайте текстовый файл с названием игры и расширением .scummvm, например \"Beneath a Steel Sky.scummvm\", содержащий только ID.\n\nНа следующем шаге добавьте папку с вашими файлами .scummvm.</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_retroarch_title">Создайте файл .scummvm для каждой игры</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_retroarch_description">Ядро ScummVM запускает игры с помощью небольших файлов .scummvm.\n\nХраните каждую игру в отдельной папке. В папке каждой игры создайте текстовый файл с расширением .scummvm, содержащий только короткое имя игры, например \"sky.scummvm\" с содержимым \"sky\". Короткие имена можно найти в списке совместимости на scummvm.org.\n\nНа следующем шаге добавьте папку, в которой находятся папки с играми.</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_title">Сначала установите игры в Vita3K</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_description">Vita3K может запускать из Papaya только те игры, которые установлены в приложении Vita3K.\n\n1. Установите игры в Vita3K и убедитесь, что они там запускаются.\n2. Запишите Title ID каждой игры из списка игр Vita3K, например \"PCSF00007\".\n3. Создайте текстовый файл с названием игры и расширением .psvita, например \"WipEout 2048.psvita\", содержащий только Title ID.\n\nСовет: Готовые файлы .psvita для большинства игр доступны в разделе \"Vita3K frontend support\" вики Retroid Pocket 5 на GitHub.\n\nНа следующем шаге добавьте папку с вашими файлами .psvita.</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_folder_title">Или: Добавьте папки игр Vita3K напрямую</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_folder_description">Вместо использования файлов .psvita Papaya также может напрямую считывать игры, установленные в Vita3K, если Vita3K хранит их в доступной вам папке.\n\n1. В Vita3K перейдите в [Settings] > [Emulator] > [Emulated System Storage Folder] и выберите папку в памяти устройства, например \"Vita3K\". Если вы уже устанавливали игры, вручную переместите существующие данные Vita3K в новую папку.\n2. Установите игры в Vita3K. Для каждой игры создаётся отдельная папка, названная по её Title ID и содержащая файл eboot.bin.\n\nНа следующем шаге добавьте папку \"ux0/app\", которая находится внутри выбранной вами папки хранилища.</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_cmod_title">Сначала экспортируйте ярлыки из Winlator</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_cmod_description">Papaya запускает игры с помощью ярлыков, которые вы создали в Winlator.\n\n1. Необязательно: В Winlator перейдите в [Settings] и укажите в [Frontend Export Path] папку, которую хотите использовать. По умолчанию ярлыки экспортируются в \"Downloads/Winlator/Frontend\".\n2. Перейдите в [Shortcuts], откройте меню ярлыка игры и выберите [Export for Frontend]. Повторите это для каждой игры.\n\nНа следующем шаге добавьте папку с экспортированными файлами .desktop.</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_ludashi_title">Сначала экспортируйте ярлыки из Winlator</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_ludashi_description">Papaya запускает игры с помощью ярлыков, которые вы создали в Winlator Ludashi.\n\n1. Необязательно: В Winlator Ludashi перейдите в [Settings] и укажите в [Shortcut Export Path] папку, которую хотите использовать. По умолчанию ярлыки экспортируются в \"Winlator/Shortcuts\" в памяти устройства.\n2. Перейдите в [Shortcuts], откройте меню ярлыка игры и выберите [Export]. Повторите это для каждой игры.\n\nНа следующем шаге добавьте папку с экспортированными файлами .desktop.</string>
+    <string name="platform_configuration_emulator_import_tips_bannerhub_title">Сначала экспортируйте игры из BannerHub</string>
+    <string name="platform_configuration_emulator_import_tips_bannerhub_description">Papaya находит ваши игры из BannerHub по небольшим файлам игр, которые BannerHub может создать для каждой игры.\n\n1. В BannerHub откройте меню игры, перейдите в её настройки ПК-игры и выберите [Frontend Export].\n2. Выберите [ES-DE] в качестве фронтенда. BannerHub сохранит файл в \"Downloads/bannerhub/frontend/ES-DE\". Повторите это для каждой игры.\n\nНа следующем шаге добавьте эту папку. Для игр из каталога Steam нужен вариант BannerHub \"Steam game\", для импортированных игр — вариант \"Local game\".</string>
+    <string name="platform_configuration_emulator_import_tips_gamehub_lite_title">Создайте файл игры для каждой игры</string>
+    <string name="platform_configuration_emulator_import_tips_gamehub_lite_description">GameHub Lite не умеет экспортировать игры для других лаунчеров, поэтому для каждой игры нужно создать небольшой текстовый файл, содержащий только её ID.\n\nИгры Steam: Создайте файл вида \"Broforce.steamappid\", содержащий Steam app ID игры, например \"274190\". ID можно найти в URL страницы игры в магазине Steam.\n\nЛокальные игры: GameHub Lite показывает ID каждой локальной игры и позволяет его скопировать. Создайте файл вида \"My Game.localgameid\", содержащий этот ID.\n\nУбедитесь, что в файлах нет лишних пробелов и переносов строк. На следующем шаге добавьте папку с этими файлами.</string>
 
     <!-- Platform configuration - Folders selection step -->
     <string name="platform_configuration_folders_selection_title">Папки</string>
@@ -562,6 +592,8 @@
     <!-- Settings - Appearance - Apps - App icon -->
     <string name="settings_appearance_app_icon_menu_title">Внешний вид значков приложений</string>
     <string name="settings_appearance_app_icon_preview_label">Предпросмотр</string>
+    <string name="settings_appearance_app_icon_preview_adaptive_label">Адаптивный</string>
+    <string name="settings_appearance_app_icon_preview_non_adaptive_label">Неадаптивный</string>
     <string name="settings_appearance_app_icon_setting_shape_title">Форма значка</string>
     <string name="settings_appearance_app_icon_setting_shape_option_circle">Круг</string>
     <string name="settings_appearance_app_icon_setting_shape_option_square">Квадрат</string>
@@ -573,6 +605,7 @@
     <string name="settings_appearance_app_icon_setting_shape_option_pixel_circle">Пиксельный круг</string>
     <string name="settings_appearance_app_icon_setting_glass_background_title">Стеклянный фон</string>
     <string name="settings_appearance_app_icon_setting_themed_title">Тематические значки</string>
+    <string name="settings_appearance_app_icon_setting_non_adaptive_shape_title">Добавлять форму неадаптивным значкам</string>
 
     <!-- Settings - Appearance - General -->
     <string name="settings_appearance_general_menu_title">@string/settings_appearance_menu_menu_option_general</string>
@@ -620,9 +653,36 @@
     <string name="settings_appearance_general_setting_game_cover_aspect_ratio_option_adaptive">Адаптивное</string>
     <string name="settings_appearance_general_setting_display_system_navigation_bar_title">Показывать системную панель навигации</string>
     <string name="settings_appearance_general_setting_recents_section_title">Показывать раздел "Недавние"</string>
-    <string name="settings_appearance_general_setting_game_backgrounds_title">Показывать фоны игр</string>
-    <string name="settings_appearance_general_setting_platform_backgrounds_title">Показывать фоны платформ</string>
+    <string name="settings_appearance_general_setting_game_backgrounds_title">Фоны игр</string>
+    <string name="settings_appearance_general_setting_platform_backgrounds_title">Фоны платформ</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_dimmed">Затемнённые</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_not_dimmed">Незатемнённые</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_disabled">Отключены</string>
     <string name="settings_appearance_general_setting_favourites_section_title">Показывать раздел "Избранное"</string>
+
+    <!-- Settings - Sounds -->
+    <string name="settings_sounds_menu_title">@string/settings_appearance_general_setting_audio_feedback_title</string>
+    <string name="settings_sounds_setting_enabled_title">Включить звуки</string>
+    <string name="settings_sounds_effects_title">Звуковые эффекты</string>
+    <string name="settings_sounds_effect_navigation_title">Навигация</string>
+    <string name="settings_sounds_effect_select_title">Выбор</string>
+    <string name="settings_sounds_effect_back_title">Назад</string>
+    <string name="settings_sounds_effect_launch_title">Запуск</string>
+    <string name="settings_sounds_effect_warning_title">Предупреждение</string>
+    <string name="settings_sounds_effect_background_title">Фоновый звук</string>
+    <string name="settings_sounds_effect_option_default">По умолчанию</string>
+    <string name="settings_sounds_effect_option_none">Нет</string>
+
+    <!-- Settings - Sounds - Sound effect -->
+    <string name="settings_sound_effect_setting_play_title">Воспроизвести звук</string>
+    <string name="settings_sound_effect_setting_volume_title">Громкость</string>
+    <string name="settings_sound_effect_sound_title">Звук</string>
+    <string name="settings_sound_effect_setting_default_sound_title">Звук по умолчанию</string>
+    <string name="settings_sound_effect_setting_no_sound_title">Без звука</string>
+    <string name="settings_sound_effect_setting_custom_sound_title">Выбрать звуковой файл</string>
+    <string name="settings_sound_effect_duration">%1$.1f с</string> <!-- Duration in seconds: "0.4 s" -->
+    <string name="settings_sound_effect_error_too_large">Выбранный файл слишком большой (макс. %1$d МБ). Пожалуйста, выберите другой.</string>
+    <string name="settings_sound_effect_error_not_playable">Не удалось воспроизвести выбранный файл. Пожалуйста, выберите другой.</string>
 
     <!-- Settings - Appearance - Layout -->
     <string name="settings_appearance_layout_menu_theme_title">Тема</string>
@@ -632,6 +692,7 @@
     <string name="settings_appearance_layout_menu_gallery_type_controller">Геймпад</string>
     <string name="settings_appearance_layout_menu_gallery_general_title">Общие</string>
     <string name="settings_appearance_layout_menu_gallery_general_auto_hide_toolbar">Показывать панель вкладок только при взаимодействии</string>
+    <string name="settings_appearance_layout_menu_gallery_general_display_sorting">Показывать параметр сортировки</string>
     <string name="settings_appearance_layout_menu_gallery_layout_title">Макет</string>
     <string name="settings_appearance_layout_menu_option_theme_type_layout_carousel">Карусель</string>
     <string name="settings_appearance_layout_menu_option_theme_type_layout_grid">Сетка</string>
@@ -670,6 +731,8 @@
     <string name="settings_appearance_background_animation_stars">Звёзды</string>
     <string name="settings_appearance_background_animation_waves">Волны</string>
     <string name="settings_appearance_background_animation_sparkles">Искры</string>
+    <string name="settings_appearance_background_animation_symbols">Символы</string>
+    <string name="settings_appearance_background_animation_platforms">Платформы</string>
     <string name="settings_appearance_background_image_key_hint_delete">Удалить</string>
     <string name="settings_appearance_background_delete_image_dialog_title">Удалить это изображение?</string>
     <string name="settings_appearance_background_delete_image_dialog_text">Изображение будет удалено только из Papaya. Исходное изображение на вашем устройстве останется без изменений.</string>
@@ -733,6 +796,7 @@
     <string name="settings_scrapers_content_description_move_down">@string/settings_platforms_content_description_move_down</string>
     <string name="settings_scrapers_label_disabled">Отключено</string>
     <string name="settings_scrapers_label_missing_api_key">Требуется API-ключ</string>
+    <string name="settings_scrapers_label_missing_account">Требуется аккаунт</string>
 
     <!-- Settings - Scraper options -->
     <string name="settings_scraper_options_title">Настройки %1$s</string>
@@ -741,7 +805,10 @@
     <string name="settings_scraper_options_setting_tgdb_fetch_fanart_as_background_label">Загружать фан-арты в качестве фонов игр</string>
     <string name="settings_scraper_options_setting_igdb_fetch_screenshots_as_background_label">Загружать скриншоты в качестве фона игры, если артов нет</string>
     <string name="settings_scraper_options_setting_sgdb_fetch_heroes_as_background_label">Загружать hero-изображения в качестве фонов игр</string>
+    <string name="settings_scraper_options_setting_screenscraper_fetch_fanart_as_background_label">@string/settings_scraper_options_setting_tgdb_fetch_fanart_as_background_label</string>
+    <string name="settings_scraper_options_setting_iidb_fetch_heroes_as_background_label">@string/settings_scraper_options_setting_sgdb_fetch_heroes_as_background_label</string>
     <string name="settings_scraper_options_setting_api_key_label">Личный API-ключ</string>
+    <string name="settings_scraper_options_setting_account_label">Аккаунт</string>
     <string name="settings_scraper_options_setting_api_key_value_not_set">Не установлено</string>
     <string name="settings_scraper_options_setting_website_label">Открыть %1$s в браузере</string>
     <string name="settings_scraper_options_setting_cover_aspect_ratio_label">Соотношение сторон обложки</string>
@@ -750,6 +817,7 @@
     <string name="settings_scraper_options_setting_cover_type_option_any">Любой</string>
     <string name="settings_scraper_options_setting_cover_type_option_static">Статичный</string>
     <string name="settings_scraper_options_setting_cover_type_option_animated">Анимированный</string>
+    <string name="settings_scraper_options_setting_iidb_cover_type_option_icon">Значок</string>
 
     <!-- Settings - Scraper API key -->
     <string name="settings_scraper_api_key_title">API-ключ %1$s</string>
@@ -761,6 +829,14 @@
     <string name="settings_scraper_api_key_test_failure_no_internet_connection_label">⚠️ Нет подключения к интернету. Ключ успешно сохранён, но не может быть проверен.</string>
     <string name="settings_scraper_api_key_test_failure_unrelated_connection_label">⚠️ Тестовый запрос не удался по не связанной с ключом причине. Ключ успешно сохранён, но не может быть проверен.</string>
     <string name="settings_scraper_api_key_test_failure_wrong_credentials_label">❌ Тестовый запрос не удался. Введённый ключ кажется недействительным. Пожалуйста, проверьте, что все символы введены правильно. Ключ сохранён в любом случае.</string>
+    <string name="settings_scraper_account_title">Аккаунт %1$s</string>
+    <string name="settings_scraper_account_username_hint">Имя пользователя</string>
+    <string name="settings_scraper_account_password_hint">Пароль</string>
+    <string name="settings_scraper_account_test_idle_label">После сохранения здесь отобразится, верны ли ваши данные для входа.</string>
+    <string name="settings_scraper_account_test_success_label">✅ Вход выполнен! Данные аккаунта верны и успешно сохранены.</string>
+    <string name="settings_scraper_account_test_failure_wrong_credentials_label">❌ Не удалось войти. Пожалуйста, проверьте имя пользователя и пароль. Введённые данные всё равно сохранены.</string>
+    <string name="settings_scraper_account_test_failure_no_internet_connection_label">⚠️ Нет подключения к интернету. Данные аккаунта успешно сохранены, но не могут быть проверены.</string>
+    <string name="settings_scraper_account_test_failure_unrelated_connection_label">⚠️ Тестовый запрос не удался по не связанной с аккаунтом причине. Данные аккаунта успешно сохранены, но не могут быть проверены.</string>
 
     <!-- Settings - Custom emulator apps -->
     <string name="settings_custom_emulator_apps_title">Настраиваемые конфигурации эмуляторов</string>
@@ -915,7 +991,7 @@
     <string name="settings_privacy_policy_section_processed_data_title">Обрабатываемые персональные данные</string>
     <string name="settings_privacy_policy_section_processed_data_text">Papaya обрабатывает информацию об установленных приложениях на вашем устройстве. Кроме того, когда вы явно предоставляете Papaya доступ к определённым папкам на вашем устройстве, она также обрабатывает метаданные файлов, расположенных в этих папках (имя файла, имя папки).</string>
     <string name="settings_privacy_policy_section_data_usage_title">Как используются ваши данные</string>
-    <string name="settings_privacy_policy_section_data_usage_text">Papaya использует информацию об установленных приложениях на вашем устройстве исключительно для отображения списков приложений на главном экране и для руководства, когда вы настраиваете ярлыки для игр внутри этих приложений (предварительный выбор установленных приложений). Эти данные не передаются третьим лицам и хранятся только локально на вашем устройстве.&lt;br&gt;&lt;br&gt;Упомянутые выше метаданные файлов в определённых папках, к которым вы явно предоставляете Papaya доступ, используются для обогащения ярлыков игр в других приложениях: имена файлов или папок могут быть отправлены на &lt;a href="https://api.igdb.com/"&gt;api.igdb.com&lt;/a&gt;, &lt;a href="https://thegamesdb.net/"&gt;thegamesdb.net&lt;/a&gt;, &lt;a href="https://steamgriddb.com/"&gt;steamgriddb.com&lt;/a&gt; и/или &lt;a href="https://rawg.io/"&gt;rawg.io&lt;/a&gt; в обмен на дополнительную информацию о ярлыке игры. Такая информация включает обложки, даты релиза, жанры и т. д. Эти дополнительные данные снова используются только для их отображения на вашем главном экране. Обратите внимание, что эти метаданные файлов могут быть переданы только одной из этих четырёх упомянутых выше служб.</string>
+    <string name="settings_privacy_policy_section_data_usage_text">Papaya использует информацию об установленных приложениях на вашем устройстве исключительно для отображения списков приложений на главном экране и для руководства, когда вы настраиваете ярлыки для игр внутри этих приложений (предварительный выбор установленных приложений). Эти данные не передаются третьим лицам и хранятся только локально на вашем устройстве.&lt;br&gt;&lt;br&gt;Упомянутые выше метаданные файлов в определённых папках, к которым вы явно предоставляете Papaya доступ, используются для обогащения ярлыков игр в других приложениях: имена файлов или папок могут быть отправлены на &lt;a href="https://api.igdb.com/"&gt;api.igdb.com&lt;/a&gt;, &lt;a href="https://thegamesdb.net/"&gt;thegamesdb.net&lt;/a&gt;, &lt;a href="https://steamgriddb.com/"&gt;steamgriddb.com&lt;/a&gt;, &lt;a href="https://rawg.io/"&gt;rawg.io&lt;/a&gt;, &lt;a href="https://www.screenscraper.fr/"&gt;screenscraper.fr&lt;/a&gt; и/или &lt;a href="https://iidb.iisu.network/"&gt;iidb.iisu.network&lt;/a&gt; в обмен на дополнительную информацию о ярлыке игры. Такая информация включает обложки, даты релиза, жанры и т. д. Эти дополнительные данные снова используются только для их отображения на вашем главном экране. Обратите внимание, что эти метаданные файлов могут быть переданы только одной из упомянутых выше служб.</string>
     <string name="settings_privacy_policy_section_managing_data_title">Управление вашими персональными данными</string>
     <string name="settings_privacy_policy_section_managing_data_text">Papaya хранит ваши персональные данные (установленные приложения, метаданные файлов) на вашем устройстве. Вы можете удалить все свои персональные данные через меню настроек Android: долгое нажатие на значок приложения Papaya, выбор "Информация о приложении", нажатие "Хранилище и кэш" и наконец "Очистить хранилище". Примечание: удаление приложения может не удалить ваши персональные данные, если включена опция резервного копирования.</string>
     <string name="settings_privacy_policy_section_contact_title">Контактная информация</string>
@@ -929,6 +1005,8 @@
     <string name="settings_about_section_attribution_tgdb">&lt;a href="https://thegamesdb.net/"&gt;thegamesdb.net&lt;/a&gt;: Обогащает вашу коллекцию игр красивыми обложками и дополнительной информацией</string>
     <string name="settings_about_section_attribution_sgdb">&lt;a href="https://steamgriddb.com/"&gt;steamgriddb.com&lt;/a&gt;: Обогащает вашу коллекцию игр красивыми обложками и дополнительной информацией</string>
     <string name="settings_about_section_attribution_rawg">&lt;a href="https://rawg.io/"&gt;rawg.io&lt;/a&gt;: Обогащает вашу коллекцию игр красивыми обложками и дополнительной информацией</string>
+    <string name="settings_about_section_attribution_screenscraper">&lt;a href="https://www.screenscraper.fr/"&gt;screenscraper.fr&lt;/a&gt;: Обогащает вашу коллекцию игр красивыми обложками и дополнительной информацией</string>
+    <string name="settings_about_section_attribution_iidb">&lt;a href="https://iidb.iisu.network/"&gt;iidb.iisu.network&lt;/a&gt;: Обогащает вашу коллекцию игр красивыми обложками и дополнительной информацией</string>
     <string name="settings_about_section_attribution_subtitle_translations">Переводы</string>
     <string name="settings_about_section_attribution_pt_br">🇧🇷 Бразильский португальский от &lt;a href="https://github.com/arielamaral"&gt;Ariel&lt;/a&gt;. Muito obrigado! 🙏</string>
     <string name="settings_about_section_attribution_es_419">🌎 Латиноамериканский и карибский испанский также от &lt;a href="https://github.com/arielamaral"&gt;Ariel&lt;/a&gt;. ¡Muchas gracias! 🙏</string>
