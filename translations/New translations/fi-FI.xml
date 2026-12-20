@@ -1,139 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Deckish - Apps -->
-    <string name="deckish_apps_shelf_favourites_title">@string/gallery_games_sorting_section_favourites_title</string>
-    <string name="deckish_apps_shelf_other_title">@string/gallery_search_section_other</string>
+    <!-- Onboarding -->
+    <string name="onboarding_theme_option_switchy_description">Käsikonsolin tuntuma</string>
 
-    <!-- Item options - App -->
-    <string name="item_options_app_menu_option_favourite_add">@string/item_options_game_file_menu_option_favourite_add</string>
-    <string name="item_options_app_menu_option_favourite_remove">@string/item_options_game_file_menu_option_favourite_remove</string>
-    <string name="item_options_app_menu_option_hide">Piilota sovellus</string>
-    <string name="item_options_app_menu_warning_dialog_hide_title">@string/item_options_game_file_warning_dialog_hide_title</string>
-    <string name="item_options_app_menu_warning_dialog_hide_text">Sovellusta ei enää näytetä sovelluslistassasi. Voit perua tämän milloin tahansa kohdasta [Asetukset] > [Sovellukset] > [Sovellus].</string>
-    <string name="item_options_app_menu_warning_dialog_hide_confirm">@string/item_options_app_menu_option_hide</string>
-    <string name="item_options_app_menu_warning_dialog_hide_dismiss">@string/common_cancel</string>
+    <!-- Switchy - Home -->
+    <string name="switchy_home_show_more">Näytä lisää</string>
+    <string name="switchy_home_all_apps_content_description">Kaikki sovellukset</string>
 
-    <!-- Settings - Main menu -->
-    <string name="settings_main_menu_menu_option_games">Pelit</string>
-    <string name="settings_main_menu_menu_option_apps">Sovellukset</string>
+    <!-- Platform configuration - Emulator apps selection step -->
+    <string name="platform_configuration_emulator_apps_selection_label_recommended_emulator_app">Suositeltu</string>
 
-    <!-- Settings - Games -->
-    <string name="settings_games_menu_title">@string/settings_main_menu_menu_option_games</string>
-    <string name="settings_games_menu_option_platforms">Alustat</string>
-    <string name="settings_games_menu_option_collections">Kokoelmat</string>
-
-    <!-- Settings - Apps -->
-    <string name="settings_apps_title">Sovellukset</string>
-    <string name="settings_apps_cta_create_folder">Luo kansio</string>
-    <string name="settings_apps_favourites">Suosikit</string>
-    <string name="settings_apps_reorder_title">Järjestä sovellukset uudelleen</string>
-    <string name="settings_apps_reorder_cta_done">@string/common_done</string>
-    <string name="settings_apps_content_description_move_up">@string/settings_platforms_content_description_move_up</string>
-    <string name="settings_apps_content_description_move_down">@string/settings_platforms_content_description_move_down</string>
-
-    <!-- Settings - Favourite apps -->
-    <string name="settings_favourite_apps_title">@string/settings_apps_favourites</string>
-    <string name="settings_favourite_apps_reorder_title">Järjestä suosikit uudelleen</string>
-    <string name="settings_favourite_apps_reorder_cta_done">@string/common_done</string>
-    <string name="settings_favourite_apps_empty">Suosikkisovelluksia ei lisätty</string>
-    <string name="settings_favourite_apps_content_description_move_up">@string/settings_platforms_content_description_move_up</string>
-    <string name="settings_favourite_apps_content_description_move_down">@string/settings_platforms_content_description_move_down</string>
-    <string name="settings_favourite_apps_tip_box_title">Mistä näen suosikkisovelluksiani?</string>
-    <string name="settings_favourite_apps_tip_box_description">Vain tietyt teemat käyttävät suosikkisovelluksiasi. Esimerkiksi Deckish-teema näyttää ne Sovellukset-välilehden yläreunassa.</string>
-
-    <!-- Settings - Emulator apps folder -->
-    <string name="settings_emulator_apps_folder_title">@string/gallery_top_bar_category_emulators</string>
-    <string name="settings_emulator_apps_folder_setting_enabled_title">Käytössä</string>
-    <string name="settings_emulator_apps_folder_tip_box_title">Hallinnoitu emulaattorikansio</string>
-    <string name="settings_emulator_apps_folder_tip_box_description">Tämä kansio kerää automaattisesti kaikki asennetut emulaattorisovellukset, joita Papaya tukee. Kun se on pois käytöstä, emulaattorisovellukset näkyvät yleisessä sovelluslistassa ja voit siirrellä niitä vapaasti.</string>
-    <string name="managed_emulator_apps_folder_name">Emulaattorit</string>
-
-    <!-- Settings - App options -->
-    <string name="settings_app_options_menu_option_move_to">Siirrä kohteeseen</string>
-    <string name="settings_app_options_menu_option_favourite">Merkitse suosikiksi</string>
-    <string name="settings_app_options_menu_option_hide">Piilota</string>
-    <string name="settings_app_options_move_to_dialog_top_level">Ylin taso</string>
-    <string name="settings_app_options_move_to_dialog_new_folder">Uusi kansio</string>
-
-    <!-- Settings - App folder -->
-    <string name="settings_app_folder_menu_option_appearance">Muokkaa kansion ulkoasua</string>
-    <string name="settings_app_folder_menu_option_delete">Poista kansio</string>
-    <string name="settings_app_folder_empty_info">Lisää sovelluksia tähän kansioon avaamalla sovelluksen valikko ja valitsemalla [%1$s].</string>
-    <string name="settings_app_folder_reorder_title">@string/settings_apps_reorder_title</string>
-    <string name="settings_app_folder_reorder_cta_done">@string/common_done</string>
-    <string name="settings_app_folder_content_description_move_up">@string/settings_platforms_content_description_move_up</string>
-    <string name="settings_app_folder_content_description_move_down">@string/settings_platforms_content_description_move_down</string>
-    <string name="settings_app_folder_delete_dialog_title">Poistetaanko kansio \"%1$s\"?</string>
-    <string name="settings_app_folder_delete_dialog_text">Kansio poistetaan. Kaikki tämän kansion sovellukset siirretään ylimmälle tasolle.</string>
-    <string name="settings_app_folder_delete_dialog_confirm">@string/settings_app_folder_menu_option_delete</string>
-    <string name="settings_app_folder_delete_dialog_dismiss">@string/common_cancel</string>
-
-    <!-- Settings - App folder appearance -->
-    <string name="settings_app_folder_edit_appearance_section_title">Kansion ulkoasu</string>
-    <string name="settings_app_folder_edit_appearance_section_folder_image">Kansion kuva (valinnainen)</string>
-    <string name="settings_app_folder_edit_appearance_section_folder_image_is_monochrome">@string/settings_platform_edit_appearance_section_platform_image_is_monochrome</string>
-    <string name="settings_app_folder_edit_appearance_section_name">@string/settings_platform_edit_appearance_section_name</string>
-    <string name="settings_app_folder_edit_appearance_key_hint_remove_image">@string/settings_platform_edit_appearance_key_hint_remove_image</string>
-    <string name="settings_app_folder_edit_appearance_exit_warning_dialog_title">Poistutaanko kansion ulkoasun muokkauksesta?</string>
-    <string name="settings_app_folder_edit_appearance_exit_warning_dialog_text">@string/settings_platform_edit_appearance_exit_warning_dialog_text</string>
-    <string name="settings_app_folder_edit_appearance_exit_warning_dialog_confirm">@string/settings_platform_edit_appearance_exit_warning_dialog_confirm</string>
-    <string name="settings_app_folder_edit_appearance_exit_warning_dialog_dismiss">@string/common_cancel</string>
-    <string name="settings_app_folder_edit_appearance_remove_image_dialog_title">Poistetaanko kansion kuva?</string>
-    <string name="settings_app_folder_edit_appearance_remove_image_dialog_text">Kansio käyttää sen sijaan oletuskuvaketta.</string>
-    <string name="settings_app_folder_edit_appearance_remove_image_dialog_confirm">@string/settings_platform_edit_appearance_remove_image_dialog_confirm</string>
-    <string name="settings_app_folder_edit_appearance_remove_image_dialog_dismiss">@string/common_cancel</string>
-
-    <!-- Settings - Platform Appearance -->
-    <string name="settings_platform_edit_appearance_section_platform_background">Alustan taustakuva</string>
-    <string name="settings_platform_edit_appearance_remove_background_dialog_title">Poistetaanko alustan taustakuva?</string>
-    <string name="settings_platform_edit_appearance_remove_background_dialog_text">Tämän alustan pelit, joilla ei ole omaa taustakuvaa, eivät enää näytä taustakuvaa.</string>
-    <string name="settings_platform_edit_appearance_remove_background_dialog_confirm">Poista taustakuva</string>
-    <string name="settings_platform_edit_appearance_remove_background_dialog_dismiss">@string/common_cancel</string>
-
-    <!-- Settings - Appearance -->
-    <string name="settings_appearance_menu_menu_option_game_appearance">Pelit</string>
-    <string name="settings_appearance_menu_menu_option_app_appearance">Sovellukset</string>
-
-    <!-- Settings - Appearance - Games -->
-    <string name="settings_appearance_games_menu_title">@string/settings_appearance_menu_menu_option_game_appearance</string>
-
-    <!-- Settings - Appearance - Apps -->
-    <string name="settings_appearance_apps_menu_title">@string/settings_appearance_menu_menu_option_app_appearance</string>
-    <string name="settings_appearance_apps_setting_app_icons_title">@string/settings_appearance_app_icon_menu_title</string>
+    <!-- Platform configuration - Emulator import tips step -->
+    <string name="platform_configuration_emulator_import_tips_title">Tuontivinkit</string>
+    <string name="platform_configuration_emulator_import_tips_description">Hyvä tietää ennen pelien lisäämistä</string>
+    <string name="platform_configuration_emulator_import_tips_gamenative_title">Vie ensin pelisi GameNativesta</string>
+    <string name="platform_configuration_emulator_import_tips_gamenative_description">Papaya löytää GameNative-pelisi pienten vientitiedostojen avulla, jotka GameNative luo jokaiselle pelille.\n\nKaikki pelit (suositeltu): Siirry GameNativessa kohtaan [Settings] > [Interface] > [Frontend Sync] ja valitse kansio jokaiselle käyttämällesi kaupalle (Steam, Epic Games, GOG). GameNative pitää kansiossa automaattisesti ajan tasalla tiedoston jokaisesta asennetusta pelistä.\n\nYksittäiset pelit: Avaa pelin valikko GameNativessa ja valitse [Export for frontend].\n\nLisää seuraavassa vaiheessa kansio(t), jotka sisältävät viedyt .steam-, .epic- ja .gog-tiedostot.</string>
+    <string name="platform_configuration_emulator_import_tips_droiddeck_title">Vie ensin pelisi DroidDeckistä</string>
+    <string name="platform_configuration_emulator_import_tips_droiddeck_description">Papaya löytää DroidDeck-pelisi pienten pelitiedostojen avulla, jotka DroidDeck luo jokaiselle pelille.\n\nKaikki pelit (suositeltu): Avaa DroidDeckissä [Library], napauta ylhäältä [Frontend files] ja valitse [Sync all game files to folder]. Valitse kansio, niin DroidDeck pitää siinä automaattisesti ajan tasalla tiedoston jokaisesta pelistä.\n\nYksittäiset pelit: Avaa peli DroidDeckissä, napauta [Shortcut] ja valitse [Export game file].\n\nLisää seuraavassa vaiheessa kansio, joka sisältää viedyt .steam-, .epic-, .gog-, .xbox- ja .pcgame-tiedostot.</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_title">Lisää ensin pelisi ScummVM:ään</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_description">ScummVM voi käynnistää Papayasta vain pelejä, jotka olet lisännyt ScummVM-sovellukseen.\n\n1. Napauta ScummVM:ssä [Add Game] ja valitse kunkin pelin kansio.\n2. Avaa pelin asetukset ScummVM:ssä ja merkitse muistiin sen ID, esim. \"sky\". ScummVM lisää siihen joskus numeron, esim. \"sky-1\". Käytä aina täsmälleen sovelluksessa näkyvää ID:tä.\n3. Luo pelikansioosi pelin mukaan nimetty tekstitiedosto, jonka pääte on .scummvm, esim. \"Beneath a Steel Sky.scummvm\", ja joka sisältää vain ID:n.\n\nLisää seuraavassa vaiheessa kansio, joka sisältää .scummvm-tiedostosi.</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_retroarch_title">Luo jokaiselle pelille .scummvm-tiedosto</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_retroarch_description">ScummVM-ydin käynnistää pelit pienten .scummvm-tiedostojen avulla.\n\nPidä jokainen peli omassa kansiossaan. Luo jokaiseen pelikansioon .scummvm-päätteinen tekstitiedosto, joka sisältää vain pelin lyhytnimen, esim. \"sky.scummvm\", jonka sisältö on \"sky\". Lyhytnimet löydät yhteensopivuusluettelosta osoitteesta scummvm.org.\n\nLisää seuraavassa vaiheessa kansio, joka sisältää pelikansiosi.</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_title">Asenna ensin pelisi Vita3K:hon</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_description">Vita3K voi käynnistää Papayasta vain pelejä, jotka on asennettu Vita3K-sovellukseen.\n\n1. Asenna pelisi Vita3K:hon ja varmista, että ne käynnistyvät siellä.\n2. Merkitse muistiin kunkin pelin Title ID Vita3K:n peliluettelosta, esim. \"PCSF00007\".\n3. Luo pelin mukaan nimetty tekstitiedosto, jonka pääte on .psvita, esim. \"WipEout 2048.psvita\", ja joka sisältää vain Title ID:n.\n\nVinkki: Valmiita .psvita-tiedostoja useimmille peleille löytyy GitHubista Retroid Pocket 5 -wikin osiosta \"Vita3K frontend support\".\n\nLisää seuraavassa vaiheessa kansio, joka sisältää .psvita-tiedostosi.</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_folder_title">Tai: Lisää Vita3K:n pelikansiot suoraan</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_folder_description">.psvita-tiedostojen luomisen sijaan Papaya voi myös lukea Vita3K:hon asennetut pelit suoraan, kunhan Vita3K säilyttää niitä kansiossa, johon sinulla on pääsy.\n\n1. Siirry Vita3K:ssa kohtaan [Settings] > [Emulator] > [Emulated System Storage Folder] ja valitse kansio laitteesi tallennustilasta, esim. \"Vita3K\". Jos olet jo asentanut pelejä, siirrä nykyiset Vita3K-tietosi uuteen kansioon itse.\n2. Asenna pelisi Vita3K:hon. Jokainen peli saa oman, Title ID:n mukaan nimetyn kansion, joka sisältää eboot.bin-tiedoston.\n\nLisää seuraavassa vaiheessa valitsemasi tallennuskansion sisällä oleva \"ux0/app\"-kansio.</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_cmod_title">Vie ensin Winlator-pikakuvakkeesi</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_cmod_description">Papaya käynnistää pelisi Winlatorissa luomiesi pikakuvakkeiden kautta.\n\n1. Valinnainen: Siirry Winlatorissa kohtaan [Settings] ja aseta [Frontend Export Path] haluamaasi kansioon. Oletuksena pikakuvakkeet viedään kansioon \"Downloads/Winlator/Frontend\".\n2. Siirry kohtaan [Shortcuts], avaa pelin pikakuvakkeen valikko ja valitse [Export for Frontend]. Toista tämä jokaiselle pelille.\n\nLisää seuraavassa vaiheessa kansio, joka sisältää viedyt .desktop-tiedostot.</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_ludashi_title">Vie ensin Winlator-pikakuvakkeesi</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_ludashi_description">Papaya käynnistää pelisi Winlator Ludashissa luomiesi pikakuvakkeiden kautta.\n\n1. Valinnainen: Siirry Winlator Ludashissa kohtaan [Settings] ja aseta [Shortcut Export Path] haluamaasi kansioon. Oletuksena pikakuvakkeet viedään laitteesi tallennustilan kansioon \"Winlator/Shortcuts\".\n2. Siirry kohtaan [Shortcuts], avaa pelin pikakuvakkeen valikko ja valitse [Export]. Toista tämä jokaiselle pelille.\n\nLisää seuraavassa vaiheessa kansio, joka sisältää viedyt .desktop-tiedostot.</string>
+    <string name="platform_configuration_emulator_import_tips_bannerhub_title">Vie ensin pelisi BannerHubista</string>
+    <string name="platform_configuration_emulator_import_tips_bannerhub_description">Papaya löytää BannerHub-pelisi pienten pelitiedostojen avulla, joita BannerHub voi luoda jokaiselle pelille.\n\n1. Avaa BannerHubissa pelin valikko, siirry sen PC-peliasetuksiin ja valitse [Frontend Export].\n2. Valitse frontendiksi [ES-DE]. BannerHub tallentaa tiedoston kansioon \"Downloads/bannerhub/frontend/ES-DE\". Toista tämä jokaiselle pelille.\n\nLisää seuraavassa vaiheessa tämä kansio. Steam-katalogin pelit tarvitsevat BannerHubin \"Steam game\" -version, tuodut pelit \"Local game\" -version.</string>
+    <string name="platform_configuration_emulator_import_tips_gamehub_lite_title">Luo jokaiselle pelille pelitiedosto</string>
+    <string name="platform_configuration_emulator_import_tips_gamehub_lite_description">GameHub Lite ei osaa viedä pelejä muille launchereille, joten sinun täytyy luoda jokaiselle pelille pieni tekstitiedosto, joka sisältää vain sen ID:n.\n\nSteam-pelit: Luo esimerkiksi tiedosto \"Broforce.steamappid\", joka sisältää pelin Steam app ID:n, esim. \"274190\". Löydät ID:n pelin Steam-kauppasivun URL-osoitteesta.\n\nPaikalliset pelit: GameHub Lite näyttää jokaisen paikallisen pelin ID:n, ja voit kopioida sen. Luo esimerkiksi tiedosto \"My Game.localgameid\", joka sisältää tämän ID:n.\n\nVarmista, ettei tiedostoissa ole ylimääräisiä välilyöntejä tai rivinvaihtoja. Lisää seuraavassa vaiheessa kansio, joka sisältää nämä tiedostot.</string>
 
     <!-- Settings - Appearance - Apps - App icon -->
-    <string name="settings_appearance_app_icon_menu_title">Sovelluskuvakkeiden ulkoasu</string>
-    <string name="settings_appearance_app_icon_preview_label">Esikatselu</string>
-    <string name="settings_appearance_app_icon_setting_shape_title">Kuvakkeen muoto</string>
-    <string name="settings_appearance_app_icon_setting_shape_option_circle">Ympyrä</string>
-    <string name="settings_appearance_app_icon_setting_shape_option_square">Neliö</string>
-    <string name="settings_appearance_app_icon_setting_shape_option_rounded_square">Pyöristetty neliö</string>
-    <string name="settings_appearance_app_icon_setting_shape_option_squircle">Pyöristetty neliö</string>
-    <string name="settings_appearance_app_icon_setting_shape_option_teardrop">Pisara</string>
-    <string name="settings_appearance_app_icon_setting_shape_option_rounded_hexagon">Kuusikulmio</string>
-    <string name="settings_appearance_app_icon_setting_shape_option_rounded_hexadecagon">Aaltoileva</string>
-    <string name="settings_appearance_app_icon_setting_shape_option_pixel_circle">Pikseliympyrä</string>
-    <string name="settings_appearance_app_icon_setting_glass_background_title">Lasitausta</string>
-    <string name="settings_appearance_app_icon_setting_themed_title">Teeman mukaiset kuvakkeet</string>
+    <string name="settings_appearance_app_icon_preview_adaptive_label">Mukautuva</string>
+    <string name="settings_appearance_app_icon_preview_non_adaptive_label">Ei-mukautuva</string>
+    <string name="settings_appearance_app_icon_setting_non_adaptive_shape_title">Lisää muoto ei-mukautuviin kuvakkeisiin</string>
 
     <!-- Settings - Appearance - General -->
-    <string name="settings_appearance_general_setting_start_category_title">Aloitusluokka</string>
-    <string name="settings_appearance_general_setting_start_category_option_games">@string/gallery_top_bar_category_games</string>
-    <string name="settings_appearance_general_setting_start_category_option_apps">@string/gallery_top_bar_category_apps</string>
-    <string name="settings_appearance_general_setting_start_category_option_streaming">@string/gallery_top_bar_category_streaming</string>
-    <string name="settings_appearance_general_setting_start_category_option_search">@string/gallery_top_bar_category_search</string>
-    <string name="settings_appearance_general_setting_platform_backgrounds_title">Näytä alustojen taustakuvat</string>
+    <string name="settings_appearance_general_setting_game_backgrounds_title">Pelien taustakuvat</string>
+    <string name="settings_appearance_general_setting_platform_backgrounds_title">Alustojen taustakuvat</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_dimmed">Himmennetty</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_not_dimmed">Ei himmennetty</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_disabled">Poistettu käytöstä</string>
 
-    <!-- Settings - Appearance - Landscape layout-->
-    <string name="settings_appearance_landscape_layout_menu_title">Teema vaaka-asennossa</string>
+    <!-- Settings - Sounds -->
+    <string name="settings_sounds_setting_enabled_title">Ota äänet käyttöön</string>
+    <string name="settings_sounds_effects_title">Äänitehosteet</string>
+    <string name="settings_sounds_effect_navigation_title">Navigointi</string>
+    <string name="settings_sounds_effect_select_title">Valitse</string>
+    <string name="settings_sounds_effect_back_title">Takaisin</string>
+    <string name="settings_sounds_effect_launch_title">Käynnistä</string>
+    <string name="settings_sounds_effect_warning_title">Varoitus</string>
+    <string name="settings_sounds_effect_background_title">Taustaääni</string>
+    <string name="settings_sounds_effect_option_default">Oletus</string>
+    <string name="settings_sounds_effect_option_none">Ei mitään</string>
 
-    <!-- Settings - Appearance - Portrait layout-->
-    <string name="settings_appearance_portrait_layout_menu_title">Teema pystyasennossa</string>
+    <!-- Settings - Sounds - Sound effect -->
+    <string name="settings_sound_effect_setting_play_title">Toista ääni</string>
+    <string name="settings_sound_effect_setting_volume_title">Äänenvoimakkuus</string>
+    <string name="settings_sound_effect_sound_title">Ääni</string>
+    <string name="settings_sound_effect_setting_default_sound_title">Oletusääni</string>
+    <string name="settings_sound_effect_setting_no_sound_title">Ei ääntä</string>
+    <string name="settings_sound_effect_setting_custom_sound_title">Valitse äänitiedosto</string>
+    <string name="settings_sound_effect_duration">%1$.1f s</string> <!-- Duration in seconds: "0.4 s" -->
+    <string name="settings_sound_effect_error_too_large">Valittu tiedosto on liian suuri (enintään %1$d Mt). Valitse toinen tiedosto.</string>
+    <string name="settings_sound_effect_error_not_playable">Valittua tiedostoa ei voi toistaa. Valitse toinen tiedosto.</string>
 
-    <!-- Shared UI -->
-    <string name="snackbar_platform_detect_new_games_all_platforms_succeeded_no_new_games">Uusien pelien etsintä valmis: Uusia pelejä ei löytynyt.</string>
-    <plurals name="snackbar_platform_detect_new_games_all_platforms_succeeded_new_games">
-        <item quantity="one">Uusien pelien etsintä valmis: Löytyi yksi uusi peli.</item>
-        <item quantity="other">Uusien pelien etsintä valmis: Löytyi %1$s uutta peliä.</item>
-    </plurals>
-    <string name="snackbar_new_config_version_available">Emulaattori konfiguraatiosta on saatavilla uusi versio asennettavaksi.</string>
+    <!-- Settings - Appearance - Layout-->
+    <string name="settings_appearance_layout_menu_gallery_general_display_sorting">Näytä lajitteluvaihtoehto</string>
+
+    <!-- Settings - Appearance - Background -->
+    <string name="settings_appearance_background_animation_symbols">Symbolit</string>
+    <string name="settings_appearance_background_animation_platforms">Alustat</string>
+
+    <!-- Settings - Scrapers -->
+    <string name="settings_scrapers_label_missing_account">Vaatii tilin</string>
+
+    <!-- Settings - Scraper options -->
+    <string name="settings_scraper_options_setting_account_label">Tili</string>
+    <string name="settings_scraper_options_setting_iidb_cover_type_option_icon">Kuvake</string>
+
+    <!-- Settings - Scraper API key -->
+    <string name="settings_scraper_account_title">%1$s-tili</string>
+    <string name="settings_scraper_account_username_hint">Käyttäjänimi</string>
+    <string name="settings_scraper_account_password_hint">Salasana</string>
+    <string name="settings_scraper_account_test_idle_label">Tallennuksen jälkeen näet täällä, ovatko kirjautumistietosi oikein.</string>
+    <string name="settings_scraper_account_test_success_label">✅ Kirjautuminen onnistui! Tilitietosi ovat oikein ja ne on tallennettu onnistuneesti.</string>
+    <string name="settings_scraper_account_test_failure_wrong_credentials_label">❌ Kirjautuminen epäonnistui. Tarkista käyttäjänimesi ja salasanasi. Syötetyt tiedot on silti tallennettu.</string>
+    <string name="settings_scraper_account_test_failure_no_internet_connection_label">⚠️ Ei internet-yhteyttä. Tilitietosi on tallennettu onnistuneesti, mutta niitä ei voitu varmistaa.</string>
+    <string name="settings_scraper_account_test_failure_unrelated_connection_label">⚠️ Testipyyntö epäonnistui syystä, joka ei liity tiliisi. Tilitietosi on tallennettu onnistuneesti, mutta niitä ei voitu varmistaa.</string>
 </resources>
