@@ -570,7 +570,7 @@
     <string name="settings_platform_edit_loading_parsing_gamelists">Reading gamelist.xml files</string>
     <string name="settings_platform_edit_loading_combining_gamelists_with_files">Combining gamelists with files</string>
     <string name="settings_platform_edit_loading_setting_up_menu">Setting up the menu structure</string>
-    <string name="settings_platform_edit_loading_error_access_denied_title">No access to the folders of this platforms</string>
+    <string name="settings_platform_edit_loading_error_access_denied_title">No access to the folders of this platform</string>
     <string name="settings_platform_edit_loading_error_access_denied_description">The system denied the access to the following folders. Please make sure that your SD card is inserted or go back and try to enter the Editor again:\n\n%1$s</string>
     <string name="settings_platform_edit_title_saving">@string/common_saving</string>
     <string name="settings_platform_edit_warning_dialog_exit_title">Exit the platform editor?</string>
