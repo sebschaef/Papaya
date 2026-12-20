@@ -1,141 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Deckish - Apps -->
-    <string name="deckish_apps_shelf_favourites_title">@string/gallery_games_sorting_section_favourites_title</string>
-    <string name="deckish_apps_shelf_other_title">@string/gallery_search_section_other</string>
+    <!-- Onboarding -->
+    <string name="onboarding_theme_option_switchy_description">Ощущение портативной консоли</string>
 
-    <!-- Item options - App -->
-    <string name="item_options_app_menu_option_favourite_add">@string/item_options_game_file_menu_option_favourite_add</string>
-    <string name="item_options_app_menu_option_favourite_remove">@string/item_options_game_file_menu_option_favourite_remove</string>
-    <string name="item_options_app_menu_option_hide">Скрыть приложение</string>
-    <string name="item_options_app_menu_warning_dialog_hide_title">@string/item_options_game_file_warning_dialog_hide_title</string>
-    <string name="item_options_app_menu_warning_dialog_hide_text">Приложение больше не будет отображаться в вашем списке приложений. Вы всегда можете вернуть его в [Настройки] > [Приложения] > [Приложение].</string>
-    <string name="item_options_app_menu_warning_dialog_hide_confirm">@string/item_options_app_menu_option_hide</string>
-    <string name="item_options_app_menu_warning_dialog_hide_dismiss">@string/common_cancel</string>
+    <!-- Switchy - Home -->
+    <string name="switchy_home_show_more">Показать ещё</string>
+    <string name="switchy_home_all_apps_content_description">Все приложения</string>
 
-    <!-- Settings - Main menu -->
-    <string name="settings_main_menu_menu_option_games">Игры</string>
-    <string name="settings_main_menu_menu_option_apps">Приложения</string>
+    <!-- Platform configuration - Emulator apps selection step -->
+    <string name="platform_configuration_emulator_apps_selection_label_recommended_emulator_app">Рекомендуется</string>
 
-    <!-- Settings - Games -->
-    <string name="settings_games_menu_title">@string/settings_main_menu_menu_option_games</string>
-    <string name="settings_games_menu_option_platforms">Платформы</string>
-    <string name="settings_games_menu_option_collections">Коллекции</string>
-
-    <!-- Settings - Apps -->
-    <string name="settings_apps_title">Приложения</string>
-    <string name="settings_apps_cta_create_folder">Создать папку</string>
-    <string name="settings_apps_favourites">Избранное</string>
-    <string name="settings_apps_reorder_title">Изменить порядок приложений</string>
-    <string name="settings_apps_reorder_cta_done">@string/common_done</string>
-    <string name="settings_apps_content_description_move_up">@string/settings_platforms_content_description_move_up</string>
-    <string name="settings_apps_content_description_move_down">@string/settings_platforms_content_description_move_down</string>
-
-    <!-- Settings - Favourite apps -->
-    <string name="settings_favourite_apps_title">@string/settings_apps_favourites</string>
-    <string name="settings_favourite_apps_reorder_title">Изменить порядок избранного</string>
-    <string name="settings_favourite_apps_reorder_cta_done">@string/common_done</string>
-    <string name="settings_favourite_apps_empty">Пока нет избранных приложений</string>
-    <string name="settings_favourite_apps_content_description_move_up">@string/settings_platforms_content_description_move_up</string>
-    <string name="settings_favourite_apps_content_description_move_down">@string/settings_platforms_content_description_move_down</string>
-    <string name="settings_favourite_apps_tip_box_title">Где найти избранные приложения?</string>
-    <string name="settings_favourite_apps_tip_box_description">Избранные приложения используются только в некоторых темах. Например, тема Deckish показывает их в самом верху вкладки приложений.</string>
-
-    <!-- Settings - Emulator apps folder -->
-    <string name="settings_emulator_apps_folder_title">@string/gallery_top_bar_category_emulators</string>
-    <string name="settings_emulator_apps_folder_setting_enabled_title">Включено</string>
-    <string name="settings_emulator_apps_folder_tip_box_title">Управляемая папка эмуляторов</string>
-    <string name="settings_emulator_apps_folder_tip_box_description">Эта папка автоматически собирает все установленные эмуляторы, которые поддерживает Papaya. Если её отключить, эмуляторы появятся в общем списке приложений, и вы сможете свободно их перемещать.</string>
-    <string name="managed_emulator_apps_folder_name">Эмуляторы</string>
-
-    <!-- Settings - App options -->
-    <string name="settings_app_options_menu_option_move_to">Переместить в</string>
-    <string name="settings_app_options_menu_option_favourite">Добавить в избранное</string>
-    <string name="settings_app_options_menu_option_hide">Скрыть</string>
-    <string name="settings_app_options_move_to_dialog_top_level">Верхний уровень</string>
-    <string name="settings_app_options_move_to_dialog_new_folder">Новая папка</string>
-
-    <!-- Settings - App folder -->
-    <string name="settings_app_folder_menu_option_appearance">Изменить внешний вид папки</string>
-    <string name="settings_app_folder_menu_option_delete">Удалить папку</string>
-    <string name="settings_app_folder_empty_info">Добавляйте приложения в эту папку через меню параметров приложения с помощью [%1$s].</string>
-    <string name="settings_app_folder_reorder_title">@string/settings_apps_reorder_title</string>
-    <string name="settings_app_folder_reorder_cta_done">@string/common_done</string>
-    <string name="settings_app_folder_content_description_move_up">@string/settings_platforms_content_description_move_up</string>
-    <string name="settings_app_folder_content_description_move_down">@string/settings_platforms_content_description_move_down</string>
-    <string name="settings_app_folder_delete_dialog_title">Удалить папку \"%1$s\"?</string>
-    <string name="settings_app_folder_delete_dialog_text">Папка будет удалена. Все приложения из этой папки будут перемещены на верхний уровень.</string>
-    <string name="settings_app_folder_delete_dialog_confirm">@string/settings_app_folder_menu_option_delete</string>
-    <string name="settings_app_folder_delete_dialog_dismiss">@string/common_cancel</string>
-
-    <!-- Settings - App folder appearance -->
-    <string name="settings_app_folder_edit_appearance_section_title">Внешний вид папки</string>
-    <string name="settings_app_folder_edit_appearance_section_folder_image">Изображение папки (необязательно)</string>
-    <string name="settings_app_folder_edit_appearance_section_folder_image_is_monochrome">@string/settings_platform_edit_appearance_section_platform_image_is_monochrome</string>
-    <string name="settings_app_folder_edit_appearance_section_name">@string/settings_platform_edit_appearance_section_name</string>
-    <string name="settings_app_folder_edit_appearance_key_hint_remove_image">@string/settings_platform_edit_appearance_key_hint_remove_image</string>
-    <string name="settings_app_folder_edit_appearance_exit_warning_dialog_title">Выйти из редактора внешнего вида папки?</string>
-    <string name="settings_app_folder_edit_appearance_exit_warning_dialog_text">@string/settings_platform_edit_appearance_exit_warning_dialog_text</string>
-    <string name="settings_app_folder_edit_appearance_exit_warning_dialog_confirm">@string/settings_platform_edit_appearance_exit_warning_dialog_confirm</string>
-    <string name="settings_app_folder_edit_appearance_exit_warning_dialog_dismiss">@string/common_cancel</string>
-    <string name="settings_app_folder_edit_appearance_remove_image_dialog_title">Удалить изображение папки?</string>
-    <string name="settings_app_folder_edit_appearance_remove_image_dialog_text">Для папки будет использоваться значок по умолчанию.</string>
-    <string name="settings_app_folder_edit_appearance_remove_image_dialog_confirm">@string/settings_platform_edit_appearance_remove_image_dialog_confirm</string>
-    <string name="settings_app_folder_edit_appearance_remove_image_dialog_dismiss">@string/common_cancel</string>
-
-    <!-- Settings - Platform Appearance -->
-    <string name="settings_platform_edit_appearance_section_platform_background">Фон платформы</string>
-    <string name="settings_platform_edit_appearance_remove_background_dialog_title">Удалить фон платформы?</string>
-    <string name="settings_platform_edit_appearance_remove_background_dialog_text">Игры этой платформы без собственного фона больше не будут отображать фон.</string>
-    <string name="settings_platform_edit_appearance_remove_background_dialog_confirm">Удалить фон</string>
-    <string name="settings_platform_edit_appearance_remove_background_dialog_dismiss">@string/common_cancel</string>
-
-    <!-- Settings - Appearance -->
-    <string name="settings_appearance_menu_menu_option_game_appearance">Игры</string>
-    <string name="settings_appearance_menu_menu_option_app_appearance">Приложения</string>
-
-    <!-- Settings - Appearance - Games -->
-    <string name="settings_appearance_games_menu_title">@string/settings_appearance_menu_menu_option_game_appearance</string>
-
-    <!-- Settings - Appearance - Apps -->
-    <string name="settings_appearance_apps_menu_title">@string/settings_appearance_menu_menu_option_app_appearance</string>
-    <string name="settings_appearance_apps_setting_app_icons_title">@string/settings_appearance_app_icon_menu_title</string>
+    <!-- Platform configuration - Emulator import tips step -->
+    <string name="platform_configuration_emulator_import_tips_title">Советы по импорту</string>
+    <string name="platform_configuration_emulator_import_tips_description">Полезно знать перед добавлением игр</string>
+    <string name="platform_configuration_emulator_import_tips_gamenative_title">Сначала экспортируйте игры из GameNative</string>
+    <string name="platform_configuration_emulator_import_tips_gamenative_description">Papaya находит ваши игры из GameNative по небольшим файлам экспорта, которые GameNative создаёт для каждой игры.\n\nВсе игры (рекомендуется): В GameNative перейдите в [Settings] > [Interface] > [Frontend Sync] и выберите папку для каждого магазина, которым вы пользуетесь (Steam, Epic Games, GOG). После этого GameNative будет автоматически поддерживать в этой папке актуальный файл для каждой установленной игры.\n\nОтдельные игры: Откройте меню игры в GameNative и выберите [Export for frontend].\n\nНа следующем шаге добавьте папку (или папки) с экспортированными файлами .steam, .epic и .gog.</string>
+    <string name="platform_configuration_emulator_import_tips_droiddeck_title">Сначала экспортируйте игры из DroidDeck</string>
+    <string name="platform_configuration_emulator_import_tips_droiddeck_description">Papaya находит ваши игры из DroidDeck по небольшим файлам игр, которые DroidDeck создаёт для каждой игры.\n\nВсе игры (рекомендуется): В DroidDeck откройте [Library], нажмите [Frontend files] вверху и выберите [Sync all game files to folder]. Выберите папку, и DroidDeck будет автоматически поддерживать в ней актуальный файл для каждой игры.\n\nОтдельные игры: Откройте игру в DroidDeck, нажмите [Shortcut] и выберите [Export game file].\n\nНа следующем шаге добавьте папку с экспортированными файлами .steam, .epic, .gog, .xbox и .pcgame.</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_title">Сначала добавьте игры в ScummVM</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_description">ScummVM может запускать из Papaya только те игры, которые вы добавили в приложении ScummVM.\n\n1. В ScummVM нажмите [Add Game] и выберите папку каждой игры.\n2. Откройте параметры игры в ScummVM и запишите её ID, например \"sky\". Иногда ScummVM добавляет к нему номер, например \"sky-1\". Всегда используйте именно тот ID, который показан в приложении.\n3. В папке с играми создайте текстовый файл с названием игры и расширением .scummvm, например \"Beneath a Steel Sky.scummvm\", содержащий только ID.\n\nНа следующем шаге добавьте папку с вашими файлами .scummvm.</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_retroarch_title">Создайте файл .scummvm для каждой игры</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_retroarch_description">Ядро ScummVM запускает игры с помощью небольших файлов .scummvm.\n\nХраните каждую игру в отдельной папке. В папке каждой игры создайте текстовый файл с расширением .scummvm, содержащий только короткое имя игры, например \"sky.scummvm\" с содержимым \"sky\". Короткие имена можно найти в списке совместимости на scummvm.org.\n\nНа следующем шаге добавьте папку, в которой находятся папки с играми.</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_title">Сначала установите игры в Vita3K</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_description">Vita3K может запускать из Papaya только те игры, которые установлены в приложении Vita3K.\n\n1. Установите игры в Vita3K и убедитесь, что они там запускаются.\n2. Запишите Title ID каждой игры из списка игр Vita3K, например \"PCSF00007\".\n3. Создайте текстовый файл с названием игры и расширением .psvita, например \"WipEout 2048.psvita\", содержащий только Title ID.\n\nСовет: Готовые файлы .psvita для большинства игр доступны в разделе \"Vita3K frontend support\" вики Retroid Pocket 5 на GitHub.\n\nНа следующем шаге добавьте папку с вашими файлами .psvita.</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_folder_title">Или: Добавьте папки игр Vita3K напрямую</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_folder_description">Вместо использования файлов .psvita Papaya также может напрямую считывать игры, установленные в Vita3K, если Vita3K хранит их в доступной вам папке.\n\n1. В Vita3K перейдите в [Settings] > [Emulator] > [Emulated System Storage Folder] и выберите папку в памяти устройства, например \"Vita3K\". Если вы уже устанавливали игры, вручную переместите существующие данные Vita3K в новую папку.\n2. Установите игры в Vita3K. Для каждой игры создаётся отдельная папка, названная по её Title ID и содержащая файл eboot.bin.\n\nНа следующем шаге добавьте папку \"ux0/app\", которая находится внутри выбранной вами папки хранилища.</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_cmod_title">Сначала экспортируйте ярлыки из Winlator</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_cmod_description">Papaya запускает игры с помощью ярлыков, которые вы создали в Winlator.\n\n1. Необязательно: В Winlator перейдите в [Settings] и укажите в [Frontend Export Path] папку, которую хотите использовать. По умолчанию ярлыки экспортируются в \"Downloads/Winlator/Frontend\".\n2. Перейдите в [Shortcuts], откройте меню ярлыка игры и выберите [Export for Frontend]. Повторите это для каждой игры.\n\nНа следующем шаге добавьте папку с экспортированными файлами .desktop.</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_ludashi_title">Сначала экспортируйте ярлыки из Winlator</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_ludashi_description">Papaya запускает игры с помощью ярлыков, которые вы создали в Winlator Ludashi.\n\n1. Необязательно: В Winlator Ludashi перейдите в [Settings] и укажите в [Shortcut Export Path] папку, которую хотите использовать. По умолчанию ярлыки экспортируются в \"Winlator/Shortcuts\" в памяти устройства.\n2. Перейдите в [Shortcuts], откройте меню ярлыка игры и выберите [Export]. Повторите это для каждой игры.\n\nНа следующем шаге добавьте папку с экспортированными файлами .desktop.</string>
+    <string name="platform_configuration_emulator_import_tips_bannerhub_title">Сначала экспортируйте игры из BannerHub</string>
+    <string name="platform_configuration_emulator_import_tips_bannerhub_description">Papaya находит ваши игры из BannerHub по небольшим файлам игр, которые BannerHub может создать для каждой игры.\n\n1. В BannerHub откройте меню игры, перейдите в её настройки ПК-игры и выберите [Frontend Export].\n2. Выберите [ES-DE] в качестве фронтенда. BannerHub сохранит файл в \"Downloads/bannerhub/frontend/ES-DE\". Повторите это для каждой игры.\n\nНа следующем шаге добавьте эту папку. Для игр из каталога Steam нужен вариант BannerHub \"Steam game\", для импортированных игр — вариант \"Local game\".</string>
+    <string name="platform_configuration_emulator_import_tips_gamehub_lite_title">Создайте файл игры для каждой игры</string>
+    <string name="platform_configuration_emulator_import_tips_gamehub_lite_description">GameHub Lite не умеет экспортировать игры для других лаунчеров, поэтому для каждой игры нужно создать небольшой текстовый файл, содержащий только её ID.\n\nИгры Steam: Создайте файл вида \"Broforce.steamappid\", содержащий Steam app ID игры, например \"274190\". ID можно найти в URL страницы игры в магазине Steam.\n\nЛокальные игры: GameHub Lite показывает ID каждой локальной игры и позволяет его скопировать. Создайте файл вида \"My Game.localgameid\", содержащий этот ID.\n\nУбедитесь, что в файлах нет лишних пробелов и переносов строк. На следующем шаге добавьте папку с этими файлами.</string>
 
     <!-- Settings - Appearance - Apps - App icon -->
-    <string name="settings_appearance_app_icon_menu_title">Внешний вид значков приложений</string>
-    <string name="settings_appearance_app_icon_preview_label">Предпросмотр</string>
-    <string name="settings_appearance_app_icon_setting_shape_title">Форма значка</string>
-    <string name="settings_appearance_app_icon_setting_shape_option_circle">Круг</string>
-    <string name="settings_appearance_app_icon_setting_shape_option_square">Квадрат</string>
-    <string name="settings_appearance_app_icon_setting_shape_option_rounded_square">Скруглённый квадрат</string>
-    <string name="settings_appearance_app_icon_setting_shape_option_squircle">Квадрокруг</string>
-    <string name="settings_appearance_app_icon_setting_shape_option_teardrop">Капля</string>
-    <string name="settings_appearance_app_icon_setting_shape_option_rounded_hexagon">Шестиугольник</string>
-    <string name="settings_appearance_app_icon_setting_shape_option_rounded_hexadecagon">Волнистый круг</string>
-    <string name="settings_appearance_app_icon_setting_shape_option_pixel_circle">Пиксельный круг</string>
-    <string name="settings_appearance_app_icon_setting_glass_background_title">Стеклянный фон</string>
-    <string name="settings_appearance_app_icon_setting_themed_title">Тематические значки</string>
+    <string name="settings_appearance_app_icon_preview_adaptive_label">Адаптивный</string>
+    <string name="settings_appearance_app_icon_preview_non_adaptive_label">Неадаптивный</string>
+    <string name="settings_appearance_app_icon_setting_non_adaptive_shape_title">Добавлять форму неадаптивным значкам</string>
 
     <!-- Settings - Appearance - General -->
-    <string name="settings_appearance_general_setting_start_category_title">Стартовая категория</string>
-    <string name="settings_appearance_general_setting_start_category_option_games">@string/gallery_top_bar_category_games</string>
-    <string name="settings_appearance_general_setting_start_category_option_apps">@string/gallery_top_bar_category_apps</string>
-    <string name="settings_appearance_general_setting_start_category_option_streaming">@string/gallery_top_bar_category_streaming</string>
-    <string name="settings_appearance_general_setting_start_category_option_search">@string/gallery_top_bar_category_search</string>
-    <string name="settings_appearance_general_setting_platform_backgrounds_title">Показывать фоны платформ</string>
+    <string name="settings_appearance_general_setting_game_backgrounds_title">Фоны игр</string>
+    <string name="settings_appearance_general_setting_platform_backgrounds_title">Фоны платформ</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_dimmed">Затемнённые</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_not_dimmed">Незатемнённые</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_disabled">Отключены</string>
 
-    <!-- Settings - Appearance - Landscape layout-->
-    <string name="settings_appearance_landscape_layout_menu_title">Тема в альбомной ориентации</string>
+    <!-- Settings - Sounds -->
+    <string name="settings_sounds_setting_enabled_title">Включить звуки</string>
+    <string name="settings_sounds_effects_title">Звуковые эффекты</string>
+    <string name="settings_sounds_effect_navigation_title">Навигация</string>
+    <string name="settings_sounds_effect_select_title">Выбор</string>
+    <string name="settings_sounds_effect_back_title">Назад</string>
+    <string name="settings_sounds_effect_launch_title">Запуск</string>
+    <string name="settings_sounds_effect_warning_title">Предупреждение</string>
+    <string name="settings_sounds_effect_background_title">Фоновый звук</string>
+    <string name="settings_sounds_effect_option_default">По умолчанию</string>
+    <string name="settings_sounds_effect_option_none">Нет</string>
 
-    <!-- Settings - Appearance - Portrait layout-->
-    <string name="settings_appearance_portrait_layout_menu_title">Тема в портретной ориентации</string>
+    <!-- Settings - Sounds - Sound effect -->
+    <string name="settings_sound_effect_setting_play_title">Воспроизвести звук</string>
+    <string name="settings_sound_effect_setting_volume_title">Громкость</string>
+    <string name="settings_sound_effect_sound_title">Звук</string>
+    <string name="settings_sound_effect_setting_default_sound_title">Звук по умолчанию</string>
+    <string name="settings_sound_effect_setting_no_sound_title">Без звука</string>
+    <string name="settings_sound_effect_setting_custom_sound_title">Выбрать звуковой файл</string>
+    <string name="settings_sound_effect_duration">%1$.1f с</string> <!-- Duration in seconds: "0.4 s" -->
+    <string name="settings_sound_effect_error_too_large">Выбранный файл слишком большой (макс. %1$d МБ). Пожалуйста, выберите другой.</string>
+    <string name="settings_sound_effect_error_not_playable">Не удалось воспроизвести выбранный файл. Пожалуйста, выберите другой.</string>
 
-    <!-- Shared UI -->
-    <string name="snackbar_platform_detect_new_games_all_platforms_succeeded_no_new_games">Завершено поиск новых игр: Новых игр не найдено.</string>
-    <plurals name="snackbar_platform_detect_new_games_all_platforms_succeeded_new_games">
-        <item quantity="one">Завершено поиск новых игр: Найдена %1$s новая игра.</item>
-        <item quantity="few">Завершено поиск новых игр: Найдено %1$s новые игры.</item>
-        <item quantity="many">Завершено поиск новых игр: Найдено %1$s новых игр.</item>
-        <item quantity="other">Завершено поиск новых игр: Найдено %1$s новых игры.</item>
-    </plurals>
-    <string name="snackbar_new_config_version_available">Новая версия конфигурации эмуляторов доступна для установки.</string>
+    <!-- Settings - Appearance - Layout-->
+    <string name="settings_appearance_layout_menu_gallery_general_display_sorting">Показывать параметр сортировки</string>
+
+    <!-- Settings - Appearance - Background -->
+    <string name="settings_appearance_background_animation_symbols">Символы</string>
+    <string name="settings_appearance_background_animation_platforms">Платформы</string>
+
+    <!-- Settings - Scrapers -->
+    <string name="settings_scrapers_label_missing_account">Требуется аккаунт</string>
+
+    <!-- Settings - Scraper options -->
+    <string name="settings_scraper_options_setting_account_label">Аккаунт</string>
+    <string name="settings_scraper_options_setting_iidb_cover_type_option_icon">Значок</string>
+
+    <!-- Settings - Scraper API key -->
+    <string name="settings_scraper_account_title">Аккаунт %1$s</string>
+    <string name="settings_scraper_account_username_hint">Имя пользователя</string>
+    <string name="settings_scraper_account_password_hint">Пароль</string>
+    <string name="settings_scraper_account_test_idle_label">После сохранения здесь отобразится, верны ли ваши данные для входа.</string>
+    <string name="settings_scraper_account_test_success_label">✅ Вход выполнен! Данные аккаунта верны и успешно сохранены.</string>
+    <string name="settings_scraper_account_test_failure_wrong_credentials_label">❌ Не удалось войти. Пожалуйста, проверьте имя пользователя и пароль. Введённые данные всё равно сохранены.</string>
+    <string name="settings_scraper_account_test_failure_no_internet_connection_label">⚠️ Нет подключения к интернету. Данные аккаунта успешно сохранены, но не могут быть проверены.</string>
+    <string name="settings_scraper_account_test_failure_unrelated_connection_label">⚠️ Тестовый запрос не удался по не связанной с аккаунтом причине. Данные аккаунта успешно сохранены, но не могут быть проверены.</string>
 </resources>
