@@ -9430,7 +9430,8 @@
         "ns"
       ],
       "launchConfiguration": {
-        "action": "android.nfc.action.TECH_DISCOVERED"
+        "action": "android.nfc.action.TECH_DISCOVERED",
+        "intentFlags": "resume"
       },
       "references": {
         "esDe": {
@@ -9478,7 +9479,8 @@
         "ns"
       ],
       "launchConfiguration": {
-        "action": "android.nfc.action.TECH_DISCOVERED"
+        "action": "android.nfc.action.TECH_DISCOVERED",
+        "intentFlags": "resume"
       },
       "references": {
         "esDe": {
@@ -9493,7 +9495,8 @@
         "ns"
       ],
       "launchConfiguration": {
-        "action": "android.nfc.action.TECH_DISCOVERED"
+        "action": "android.nfc.action.TECH_DISCOVERED",
+        "intentFlags": "resume"
       },
       "references": {
         "esDe": {
@@ -9508,7 +9511,8 @@
         "ns"
       ],
       "launchConfiguration": {
-        "action": "android.nfc.action.TECH_DISCOVERED"
+        "action": "android.nfc.action.TECH_DISCOVERED",
+        "intentFlags": "resume"
       },
       "references": {
         "esDe": {
