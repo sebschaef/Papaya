@@ -10846,7 +10846,7 @@
         "ps2"
       ],
       "launchConfiguration": {
-        "explicitActivity": "kr.co.iefriends.pcsx2.MainActivity"
+        "explicitActivity": "com.armsx2.Main"
       },
       "references": {
         "esDe": {
