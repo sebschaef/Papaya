@@ -1207,11 +1207,11 @@
     <string name="shared_ui_loading_screen_label_default">Loading</string>
     <string name="shared_ui_toggleablebox_contentdescription_checked">Selected</string>
     <string name="shared_ui_toggleablebox_contentdescription_unchecked">Not selected</string>
-    <string name="snackbar_platform_scraper_enqueued">Enqueued: Scraping details of your \"%1$s\ games".</string>
+    <string name="snackbar_platform_scraper_enqueued">Enqueued: Scraping details of your \"%1$s\" games.</string>
     <string name="snackbar_platform_scraper_running">Running in background: Scraping details of your \"%1$s\" games.</string>
     <string name="snackbar_platform_scraper_succeeded">Finished scraping details of your \"%1$s\" games.</string>
     <string name="snackbar_platform_scraper_failure">Scraping details of your \"%1$s\" games failed.</string>
-    <string name="snackbar_platform_scraper_all_platforms_enqueued">Enqueued: Scraping details of your games".</string>
+    <string name="snackbar_platform_scraper_all_platforms_enqueued">Enqueued: Scraping details of your games.</string>
     <string name="snackbar_platform_scraper_all_platforms_running">Running in background: Scraping details of your games.</string>
     <string name="snackbar_platform_scraper_all_platforms_succeeded">Finished scraping details of your games.</string>
     <string name="snackbar_platform_scraper_all_platforms_failure">Scraping details of your games failed.</string>
