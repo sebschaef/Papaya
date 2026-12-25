@@ -31,6 +31,7 @@
     <string name="onboarding_theme_option_gallery_description">Gamepad + Touch</string>
     <string name="onboarding_theme_option_deckish_description">TV-like</string>
     <string name="onboarding_theme_option_xmb_description">PSP feeling</string>
+    <string name="onboarding_theme_option_switchy_description">Handheld feeling</string>
     <string name="onboarding_collection_setup_title">Start your game collection</string>
     <string name="onboarding_collection_setup_subtitle">You can always add new games and platforms later on.</string>
     <string name="onboarding_collection_setup_option_quick_start">Quick start</string>
@@ -121,6 +122,10 @@
     <string name="xmb_settings_option_settings_title">Papaya Settings</string>
     <string name="xmb_search_option_new_search_title">New search</string>
 
+    <!-- Switchy - Home -->
+    <string name="switchy_home_show_more">Show more</string>
+    <string name="switchy_home_all_apps_content_description">All apps</string>
+
     <!-- Platform configuration - Key hints-->
     <string name="platform_configuration_key_hints_next_step">Next step</string>
     <string name="platform_configuration_key_hints_previous_step_done">Previous step / Done</string>
@@ -163,11 +168,36 @@
     <string name="platform_configuration_emulator_apps_selection_tip_box_title">Can not find your emulator app in the list?</string>
     <string name="platform_configuration_emulator_apps_selection_tip_box_description">Unfortunately this means that the emulator is not supported out of the box.\nHowever, you can add the configuration yourself in [Settings] > [Advanced] > [Custom emulator apps] > [Create].</string>
     <string name="platform_configuration_emulator_apps_selection_label_custom_emulator_app">@string/common_custom</string>
+    <string name="platform_configuration_emulator_apps_selection_label_recommended_emulator_app">Recommended</string>
     <string name="platform_configuration_emulator_apps_selection_label_emulator_app_installed">Installed</string>
     <string name="platform_configuration_emulator_apps_selection_label_emulator_app_not_installed">Not installed</string>
     <string name="platform_configuration_emulator_apps_selection_label_emulator_app_get_on_play_store">Get it on Google Play</string>
     <string name="platform_configuration_emulator_apps_selection_error_dialog_title">Emulator app is not installed</string>
     <string name="platform_configuration_emulator_apps_selection_error_dialog_text">Please download and install the emulator app first to be able to select it here.</string>
+
+    <!-- Platform configuration - Emulator import tips step -->
+    <string name="platform_configuration_emulator_import_tips_title">Import tips</string>
+    <string name="platform_configuration_emulator_import_tips_description">Good to know before adding your games</string>
+    <string name="platform_configuration_emulator_import_tips_gamenative_title">Export your games from GameNative first</string>
+    <string name="platform_configuration_emulator_import_tips_gamenative_description">Papaya finds your GameNative games through small export files that GameNative creates for each game.\n\nAll games (recommended): In GameNative, go to [Settings] > [Interface] > [Frontend Sync] and pick a folder for each store you use (Steam, Epic Games, GOG). GameNative then keeps a file for every installed game in that folder up to date automatically.\n\nSingle games: Open the game\'s menu in GameNative and select [Export for frontend].\n\nIn the next step, add the folder(s) containing the exported .steam, .epic and .gog files.</string>
+    <string name="platform_configuration_emulator_import_tips_droiddeck_title">Export your games from DroidDeck first</string>
+    <string name="platform_configuration_emulator_import_tips_droiddeck_description">Papaya finds your DroidDeck games through small game files that DroidDeck creates for each game.\n\nAll games (recommended): In DroidDeck, open your [Library], tap [Frontend files] at the top and select [Sync all game files to folder]. Choose a folder, and DroidDeck keeps a file for every game in it up to date automatically.\n\nSingle games: Open a game in DroidDeck, tap [Shortcut] and select [Export game file].\n\nIn the next step, add the folder containing the exported .steam, .epic, .gog, .xbox and .pcgame files.</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_title">Add your games in ScummVM first</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_description">ScummVM can only start games from Papaya that you\'ve added in the ScummVM app.\n\n1. In ScummVM, tap [Add Game] and select the folder of each game.\n2. Open the game\'s options in ScummVM and note its ID, e.g. \"sky\". ScummVM sometimes adds a number to it, e.g. \"sky-1\". Always use the exact ID shown in the app.\n3. In your game folder, create a text file named after the game with the .scummvm extension, e.g. \"Beneath a Steel Sky.scummvm\", that contains only the ID.\n\nIn the next step, add the folder containing your .scummvm files.</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_retroarch_title">Create a .scummvm file for each game</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_retroarch_description">The ScummVM core starts games through small .scummvm files.\n\nKeep every game in its own folder. In each game folder, create a text file with the .scummvm extension that contains only the game\'s short name, e.g. \"sky.scummvm\" containing \"sky\". You can find the short names in the compatibility list on scummvm.org.\n\nIn the next step, add the folder containing your game folders.</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_title">Install your games in Vita3K first</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_description">Vita3K can only start games from Papaya that are installed in the Vita3K app.\n\n1. Install your games in Vita3K and make sure they start there.\n2. Note the Title ID of each game from Vita3K\'s game list, e.g. \"PCSF00007\".\n3. Create a text file named after the game with the .psvita extension, e.g. \"WipEout 2048.psvita\", that contains only the Title ID.\n\nTip: Ready-made .psvita files for most games are available in the \"Vita3K frontend support\" section of the Retroid Pocket 5 Wiki on GitHub.\n\nIn the next step, add the folder containing your .psvita files.</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_folder_title">Or: Add your Vita3K game folders directly</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_folder_description">Instead of creating .psvita files, Papaya can also read the games installed in Vita3K directly, as long as Vita3K keeps them in a folder you can access.\n\n1. In Vita3K, go to [Settings] > [Emulator] > [Emulated System Storage Folder] and choose a folder on your device storage, e.g. \"Vita3K\". If you\'ve already installed games, move your existing Vita3K data to the new folder manually.\n2. Install your games in Vita3K. Each game gets its own folder named after its Title ID, containing an eboot.bin file.\n\nIn the next step, add the \"ux0/app\" folder inside the storage folder you chose.</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_cmod_title">Export your Winlator shortcuts first</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_cmod_description">Papaya starts your games through the shortcuts you\'ve created in Winlator.\n\n1. Optional: In Winlator, go to [Settings] and set the [Frontend Export Path] to the folder you want to use. By default, shortcuts are exported to \"Downloads/Winlator/Frontend\".\n2. Go to [Shortcuts], open the menu of a game\'s shortcut and select [Export for Frontend]. Repeat this for every game.\n\nIn the next step, add the folder containing the exported .desktop files.</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_ludashi_title">Export your Winlator shortcuts first</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_ludashi_description">Papaya starts your games through the shortcuts you\'ve created in Winlator Ludashi.\n\n1. Optional: In Winlator Ludashi, go to [Settings] and set the [Shortcut Export Path] to the folder you want to use. By default, shortcuts are exported to \"Winlator/Shortcuts\" on your device storage.\n2. Go to [Shortcuts], open the menu of a game\'s shortcut and select [Export]. Repeat this for every game.\n\nIn the next step, add the folder containing the exported .desktop files.</string>
+    <string name="platform_configuration_emulator_import_tips_bannerhub_title">Export your games from BannerHub first</string>
+    <string name="platform_configuration_emulator_import_tips_bannerhub_description">Papaya finds your BannerHub games through small game files that BannerHub can create for each game.\n\n1. In BannerHub, open the menu of a game, go to its PC game settings and select [Frontend Export].\n2. Choose [ES-DE] as the frontend. BannerHub saves the file to \"Downloads/bannerhub/frontend/ES-DE\". Repeat this for every game.\n\nIn the next step, add this folder. Games from the Steam catalog need the \"Steam game\" variant of BannerHub, imported games the \"Local game\" variant.</string>
+    <string name="platform_configuration_emulator_import_tips_gamehub_lite_title">Create a game file for each game</string>
+    <string name="platform_configuration_emulator_import_tips_gamehub_lite_description">GameHub Lite can\'t export games for other launchers, so you need to create a small text file for each game that contains only its ID.\n\nSteam games: Create a file like \"Broforce.steamappid\" that contains the game\'s Steam app ID, e.g. \"274190\". You can find the ID in the URL of the game\'s Steam store page.\n\nLocal games: GameHub Lite shows the ID of each local game and lets you copy it. Create a file like \"My Game.localgameid\" that contains this ID.\n\nMake sure the files contain no extra spaces or line breaks. In the next step, add the folder containing these files.</string>
 
     <!-- Platform configuration - Folders selection step -->
     <string name="platform_configuration_folders_selection_title">Folders</string>
@@ -540,7 +570,7 @@
     <string name="settings_platform_edit_loading_parsing_gamelists">Reading gamelist.xml files</string>
     <string name="settings_platform_edit_loading_combining_gamelists_with_files">Combining gamelists with files</string>
     <string name="settings_platform_edit_loading_setting_up_menu">Setting up the menu structure</string>
-    <string name="settings_platform_edit_loading_error_access_denied_title">No access to the folders of this platforms</string>
+    <string name="settings_platform_edit_loading_error_access_denied_title">No access to the folders of this platform</string>
     <string name="settings_platform_edit_loading_error_access_denied_description">The system denied the access to the following folders. Please make sure that your SD card is inserted or go back and try to enter the Editor again:\n\n%1$s</string>
     <string name="settings_platform_edit_title_saving">@string/common_saving</string>
     <string name="settings_platform_edit_warning_dialog_exit_title">Exit the platform editor?</string>
@@ -571,6 +601,8 @@
     <!-- Settings - Appearance - Apps - App icon -->
     <string name="settings_appearance_app_icon_menu_title">App icon appearance</string>
     <string name="settings_appearance_app_icon_preview_label">Preview</string>
+    <string name="settings_appearance_app_icon_preview_adaptive_label">Adaptive</string>
+    <string name="settings_appearance_app_icon_preview_non_adaptive_label">Non-adaptive</string>
     <string name="settings_appearance_app_icon_setting_shape_title">Icon shape</string>
     <string name="settings_appearance_app_icon_setting_shape_option_circle">Circle</string>
     <string name="settings_appearance_app_icon_setting_shape_option_square">Square</string>
@@ -582,6 +614,7 @@
     <string name="settings_appearance_app_icon_setting_shape_option_pixel_circle">Pixel circle</string>
     <string name="settings_appearance_app_icon_setting_glass_background_title">Glass background</string>
     <string name="settings_appearance_app_icon_setting_themed_title">Themed</string>
+    <string name="settings_appearance_app_icon_setting_non_adaptive_shape_title">Add shape to non-adaptive icons</string>
 
     <!-- Settings - Appearance - General -->
     <string name="settings_appearance_general_menu_title">@string/settings_appearance_menu_menu_option_general</string>
@@ -638,21 +671,50 @@
     <string name="settings_appearance_general_setting_game_cover_aspect_ratio_option_4_3" translatable="false">@string/settings_appearance_general_setting_app_cover_aspect_ratio_option_4_3</string>
     <string name="settings_appearance_general_setting_display_system_navigation_bar_title">Display system navigation bar</string>
     <string name="settings_appearance_general_setting_recents_section_title">Display \"Recents\" section</string>
-    <string name="settings_appearance_general_setting_game_backgrounds_title">Display game backgrounds</string>
-    <string name="settings_appearance_general_setting_platform_backgrounds_title">Display platform backgrounds</string>
+    <string name="settings_appearance_general_setting_game_backgrounds_title">Game backgrounds</string>
+    <string name="settings_appearance_general_setting_platform_backgrounds_title">Platform backgrounds</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_dimmed">Dimmed</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_not_dimmed">Not dimmed</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_disabled">Disabled</string>
     <string name="settings_appearance_general_setting_favourites_section_title">Display \"Favorites\" section</string>
+
+    <!-- Settings - Sounds -->
+    <string name="settings_sounds_menu_title">@string/settings_appearance_general_setting_audio_feedback_title</string>
+    <string name="settings_sounds_setting_enabled_title">Enable sounds</string>
+    <string name="settings_sounds_effects_title">Sound effects</string>
+    <string name="settings_sounds_effect_navigation_title">Navigation</string>
+    <string name="settings_sounds_effect_select_title">Select</string>
+    <string name="settings_sounds_effect_back_title">Back</string>
+    <string name="settings_sounds_effect_launch_title">Launch</string>
+    <string name="settings_sounds_effect_warning_title">Warning</string>
+    <string name="settings_sounds_effect_background_title">Background</string>
+    <string name="settings_sounds_effect_option_default">Default</string>
+    <string name="settings_sounds_effect_option_none">None</string>
+
+    <!-- Settings - Sounds - Sound effect -->
+    <string name="settings_sound_effect_setting_play_title">Play sound</string>
+    <string name="settings_sound_effect_setting_volume_title">Volume</string>
+    <string name="settings_sound_effect_sound_title">Sound</string>
+    <string name="settings_sound_effect_setting_default_sound_title">Default sound</string>
+    <string name="settings_sound_effect_setting_no_sound_title">No sound</string>
+    <string name="settings_sound_effect_setting_custom_sound_title">Pick a sound file</string>
+    <string name="settings_sound_effect_duration">%1$.1f s</string> <!-- Duration in seconds: "0.4 s" -->
+    <string name="settings_sound_effect_error_too_large">The selected file is too large (max. %1$d MB). Please pick another one.</string>
+    <string name="settings_sound_effect_error_not_playable">The selected file can not be played. Please pick another one.</string>
 
     <!-- Settings - Appearance - Layout-->
     <string name="settings_appearance_layout_menu_theme_title">Theme</string>
     <string name="settings_appearance_layout_menu_theme_gallery" translatable="false">Gallery</string>
     <string name="settings_appearance_layout_menu_theme_deckish" translatable="false">Deckish</string>
     <string name="settings_appearance_layout_menu_theme_xmb" translatable="false">XMB</string>
+    <string name="settings_appearance_layout_menu_theme_switchy" translatable="false">Switchy</string>
     <string name="settings_appearance_layout_menu_theme_configuration_title">Theme configuration</string>
     <string name="settings_appearance_layout_menu_gallery_type_title">Type</string>
     <string name="settings_appearance_layout_menu_gallery_type_touch">Touch</string>
     <string name="settings_appearance_layout_menu_gallery_type_controller">Controller</string>
     <string name="settings_appearance_layout_menu_gallery_general_title">General</string>
     <string name="settings_appearance_layout_menu_gallery_general_auto_hide_toolbar">Display tab bar only on interaction</string>
+    <string name="settings_appearance_layout_menu_gallery_general_display_sorting">Display the sorting option</string>
     <string name="settings_appearance_layout_menu_gallery_layout_title">Layout</string>
     <string name="settings_appearance_layout_menu_option_theme_type_layout_carousel">Carousel</string>
     <string name="settings_appearance_layout_menu_option_theme_type_layout_grid">Grid</string>
@@ -691,6 +753,8 @@
     <string name="settings_appearance_background_animation_stars">Stars</string>
     <string name="settings_appearance_background_animation_waves">Waves</string>
     <string name="settings_appearance_background_animation_sparkles">Sparkles</string>
+    <string name="settings_appearance_background_animation_symbols">Symbols</string>
+    <string name="settings_appearance_background_animation_platforms">Platforms</string>
     <string name="settings_appearance_background_image_key_hint_delete">Delete</string>
     <string name="settings_appearance_background_delete_image_dialog_title">Delete this image?</string>
     <string name="settings_appearance_background_delete_image_dialog_text">The image will only be removed from Papaya. The original image on your device remains untouched.</string>
@@ -761,6 +825,7 @@
     <string name="settings_scrapers_content_description_move_down">@string/settings_platforms_content_description_move_down</string>
     <string name="settings_scrapers_label_disabled">Disabled</string>
     <string name="settings_scrapers_label_missing_api_key">Requires API key</string>
+    <string name="settings_scrapers_label_missing_account">Requires account</string>
 
     <!-- Settings - Scraper options -->
     <string name="settings_scraper_options_title">%1$s Settings</string>
@@ -769,7 +834,10 @@
     <string name="settings_scraper_options_setting_tgdb_fetch_fanart_as_background_label">Fetch fanart as game backgrounds</string>
     <string name="settings_scraper_options_setting_igdb_fetch_screenshots_as_background_label">Fetch screenshots as game background if no artworks exist</string>
     <string name="settings_scraper_options_setting_sgdb_fetch_heroes_as_background_label">Fetch heroes as game backgrounds</string>
+    <string name="settings_scraper_options_setting_screenscraper_fetch_fanart_as_background_label">@string/settings_scraper_options_setting_tgdb_fetch_fanart_as_background_label</string>
+    <string name="settings_scraper_options_setting_iidb_fetch_heroes_as_background_label">@string/settings_scraper_options_setting_sgdb_fetch_heroes_as_background_label</string>
     <string name="settings_scraper_options_setting_api_key_label">Personal API key</string>
+    <string name="settings_scraper_options_setting_account_label">Account</string>
     <string name="settings_scraper_options_setting_api_key_value_not_set">Not set</string>
     <string name="settings_scraper_options_setting_website_label">Open %1$s in Browser</string>
     <string name="settings_scraper_options_setting_cover_aspect_ratio_label">Cover aspect ratio</string>
@@ -782,6 +850,9 @@
     <string name="settings_scraper_options_setting_cover_type_option_any">Any</string>
     <string name="settings_scraper_options_setting_cover_type_option_static">Static</string>
     <string name="settings_scraper_options_setting_cover_type_option_animated">Animated</string>
+    <string name="settings_scraper_options_setting_iidb_cover_type_option_boxart" translatable="false">BoxArt</string>
+    <string name="settings_scraper_options_setting_iidb_cover_type_option_iisu_boxart" translatable="false">iiSU BoxArt</string>
+    <string name="settings_scraper_options_setting_iidb_cover_type_option_icon">Icon</string>
 
     <!-- Settings - Scraper API key -->
     <string name="settings_scraper_api_key_title">%1$s API key</string>
@@ -793,6 +864,14 @@
     <string name="settings_scraper_api_key_test_failure_no_internet_connection_label">⚠️ No internet connection. Your key has been saved successfully but could not be verified.</string>
     <string name="settings_scraper_api_key_test_failure_unrelated_connection_label">⚠️ Test request failed for an unrelated reason. Your key has been saved successfully but could not be verified.</string>
     <string name="settings_scraper_api_key_test_failure_wrong_credentials_label">❌ Test request failed. The entered key seems to be invalid. Please verify that no characters were missed. The entered key has been saved regardlessly.</string>
+    <string name="settings_scraper_account_title">%1$s account</string>
+    <string name="settings_scraper_account_username_hint">Username</string>
+    <string name="settings_scraper_account_password_hint">Password</string>
+    <string name="settings_scraper_account_test_idle_label">After saving, you will see here if your login details are valid.</string>
+    <string name="settings_scraper_account_test_success_label">✅ Login successful! Your account details are valid and were saved successfully.</string>
+    <string name="settings_scraper_account_test_failure_wrong_credentials_label">❌ Login failed. Please check your username and password. The entered details have been saved regardless.</string>
+    <string name="settings_scraper_account_test_failure_no_internet_connection_label">⚠️ No internet connection. Your account details have been saved successfully but could not be verified.</string>
+    <string name="settings_scraper_account_test_failure_unrelated_connection_label">⚠️ Test request failed for an unrelated reason. Your account details have been saved successfully but could not be verified.</string>
 
     <!-- Settings - Custom emulator apps -->
     <string name="settings_custom_emulator_apps_title">Custom emulator configurations</string>
@@ -1064,7 +1143,7 @@
     <string name="settings_privacy_policy_section_processed_data_title">Processed personal data</string>
     <string name="settings_privacy_policy_section_processed_data_text">Papaya processes information about the installed Apps on your device. Additionally, when you explicitly grant Papaya access to certain folders on your device, it will also process metadata of the files located inside this folder (file name, folder name).</string>
     <string name="settings_privacy_policy_section_data_usage_title">How is your data used</string>
-    <string name="settings_privacy_policy_section_data_usage_text">Papaya uses the information about the installed Apps on your device solely for displaying the App lists on the Home screen and for guiding you when you set up shortcuts to games inside these Apps (Preselecting installed Apps). This data is not shared with any third party and is only stored locally on your device.&lt;br&gt;&lt;br&gt;The aforementioned metadata of files in certain folders you grant Papaya explicitly access to, is used to enrich the shortcuts to games in other Apps: The file names or folder names might be sent to &lt;a href="https://api.igdb.com/"&gt;api.igdb.com&lt;/a&gt;, &lt;a href="https://thegamesdb.net/"&gt;thegamesdb.net&lt;/a&gt;, &lt;a href="https://steamgriddb.com/"&gt;steamgriddb.com&lt;/a&gt; and/or &lt;a href="https://rawg.io/"&gt;rawg.io&lt;/a&gt; in exchange for more details about the game shortcut. Such details include cover images, release dates, genres etc. This additional data is again only used to display them on your Home screen. Please note that this file metadata might only be shared with one of these four services mentioned above.</string>
+    <string name="settings_privacy_policy_section_data_usage_text">Papaya uses the information about the installed Apps on your device solely for displaying the App lists on the Home screen and for guiding you when you set up shortcuts to games inside these Apps (Preselecting installed Apps). This data is not shared with any third party and is only stored locally on your device.&lt;br&gt;&lt;br&gt;The aforementioned metadata of files in certain folders you grant Papaya explicitly access to, is used to enrich the shortcuts to games in other Apps: The file names or folder names might be sent to &lt;a href="https://api.igdb.com/"&gt;api.igdb.com&lt;/a&gt;, &lt;a href="https://thegamesdb.net/"&gt;thegamesdb.net&lt;/a&gt;, &lt;a href="https://steamgriddb.com/"&gt;steamgriddb.com&lt;/a&gt;, &lt;a href="https://rawg.io/"&gt;rawg.io&lt;/a&gt;, &lt;a href="https://www.screenscraper.fr/"&gt;screenscraper.fr&lt;/a&gt; and/or &lt;a href="https://iidb.iisu.network/"&gt;iidb.iisu.network&lt;/a&gt; in exchange for more details about the game shortcut. Such details include cover images, release dates, genres etc. This additional data is again only used to display them on your Home screen. Please note that this file metadata might only be shared with one of the services mentioned above.</string>
     <string name="settings_privacy_policy_section_managing_data_title">Managing your personal data</string>
     <string name="settings_privacy_policy_section_managing_data_text">Papaya stores your personal data (Installed Apps, file metadata) on your device. You can erase all of your personal data via Android\'s App settings menu: Long click Papaya\'s App icon, select "App Info", click "storage &amp; cache" and finally "clear storage". Note: Uninstalling the App might not necessarily remove your personal data if a backup option is enabled.</string>
     <string name="settings_privacy_policy_section_contact_title">Contact</string>
@@ -1078,6 +1157,8 @@
     <string name="settings_about_section_attribution_tgdb">&lt;a href="https://thegamesdb.net/"&gt;thegamesdb.net&lt;/a&gt;: Enriching your games collection with beautiful covers and more details</string>
     <string name="settings_about_section_attribution_sgdb">&lt;a href="https://steamgriddb.com/"&gt;steamgriddb.com&lt;/a&gt;: Enriching your games collection with beautiful covers and more details</string>
     <string name="settings_about_section_attribution_rawg">&lt;a href="https://rawg.io/"&gt;rawg.io&lt;/a&gt;: Enriching your games collection with beautiful covers and more details</string>
+    <string name="settings_about_section_attribution_screenscraper">&lt;a href="https://www.screenscraper.fr/"&gt;screenscraper.fr&lt;/a&gt;: Enriching your games collection with beautiful covers and more details</string>
+    <string name="settings_about_section_attribution_iidb">&lt;a href="https://iidb.iisu.network/"&gt;iidb.iisu.network&lt;/a&gt;: Enriching your games collection with beautiful covers and more details</string>
     <string name="settings_about_section_attribution_subtitle_translations">Translations</string>
     <string name="settings_about_section_attribution_pt_br">🇧🇷 Brazilian Portuguese by &lt;a href="https://github.com/arielamaral"&gt;Ariel&lt;/a&gt;. Muito obrigado! 🙏</string>
     <string name="settings_about_section_attribution_es_419">🌎 Latin american and Caribbean Spanish also by &lt;a href="https://github.com/arielamaral"&gt;Ariel&lt;/a&gt;. ¡Muchas gracias! 🙏</string>
@@ -1126,11 +1207,11 @@
     <string name="shared_ui_loading_screen_label_default">Loading</string>
     <string name="shared_ui_toggleablebox_contentdescription_checked">Selected</string>
     <string name="shared_ui_toggleablebox_contentdescription_unchecked">Not selected</string>
-    <string name="snackbar_platform_scraper_enqueued">Enqueued: Scraping details of your \"%1$s\ games".</string>
+    <string name="snackbar_platform_scraper_enqueued">Enqueued: Scraping details of your \"%1$s\" games.</string>
     <string name="snackbar_platform_scraper_running">Running in background: Scraping details of your \"%1$s\" games.</string>
     <string name="snackbar_platform_scraper_succeeded">Finished scraping details of your \"%1$s\" games.</string>
     <string name="snackbar_platform_scraper_failure">Scraping details of your \"%1$s\" games failed.</string>
-    <string name="snackbar_platform_scraper_all_platforms_enqueued">Enqueued: Scraping details of your games".</string>
+    <string name="snackbar_platform_scraper_all_platforms_enqueued">Enqueued: Scraping details of your games.</string>
     <string name="snackbar_platform_scraper_all_platforms_running">Running in background: Scraping details of your games.</string>
     <string name="snackbar_platform_scraper_all_platforms_succeeded">Finished scraping details of your games.</string>
     <string name="snackbar_platform_scraper_all_platforms_failure">Scraping details of your games failed.</string>

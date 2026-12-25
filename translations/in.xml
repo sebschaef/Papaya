@@ -25,6 +25,7 @@
     <string name="onboarding_theme_option_gallery_description">Gamepad + Sentuh</string>
     <string name="onboarding_theme_option_deckish_description">Seperti TV</string>
     <string name="onboarding_theme_option_xmb_description">Nuansa PSP</string>
+    <string name="onboarding_theme_option_switchy_description">Nuansa handheld</string>
     <string name="onboarding_collection_setup_title">Mulai koleksi game kamu</string>
     <string name="onboarding_collection_setup_subtitle">Kamu selalu bisa menambahkan game dan platform baru nanti.</string>
     <string name="onboarding_collection_setup_option_quick_start">Mulai cepat</string>
@@ -113,6 +114,10 @@
     <string name="xmb_settings_option_settings_title">Pengaturan Papaya</string>
     <string name="xmb_search_option_new_search_title">Pencarian baru</string>
 
+    <!-- Switchy - Home -->
+    <string name="switchy_home_show_more">Tampilkan lainnya</string>
+    <string name="switchy_home_all_apps_content_description">Semua aplikasi</string>
+
     <!-- Platform configuration - Key hints-->
     <string name="platform_configuration_key_hints_next_step">Langkah berikutnya</string>
     <string name="platform_configuration_key_hints_previous_step_done">Langkah sebelumnya / Selesai</string>
@@ -155,11 +160,36 @@
     <string name="platform_configuration_emulator_apps_selection_tip_box_title">Tidak menemukan aplikasi emulatormu di daftar?</string>
     <string name="platform_configuration_emulator_apps_selection_tip_box_description">Sayangnya, ini berarti emulator tersebut belum didukung secara bawaan.\nNamun, kamu bisa menambahkan konfigurasinya sendiri di [Pengaturan] > [Lanjutan] > [Aplikasi emulator kustom] > [Buat].</string>
     <string name="platform_configuration_emulator_apps_selection_label_custom_emulator_app">@string/common_custom</string>
+    <string name="platform_configuration_emulator_apps_selection_label_recommended_emulator_app">Direkomendasikan</string>
     <string name="platform_configuration_emulator_apps_selection_label_emulator_app_installed">Terpasang</string>
     <string name="platform_configuration_emulator_apps_selection_label_emulator_app_not_installed">Belum terpasang</string>
     <string name="platform_configuration_emulator_apps_selection_label_emulator_app_get_on_play_store">Dapatkan di Google Play</string>
     <string name="platform_configuration_emulator_apps_selection_error_dialog_title">Aplikasi emulator belum terpasang</string>
     <string name="platform_configuration_emulator_apps_selection_error_dialog_text">Unduh dan pasang aplikasi emulator terlebih dahulu agar bisa memilihnya di sini.</string>
+
+    <!-- Platform configuration - Emulator import tips step -->
+    <string name="platform_configuration_emulator_import_tips_title">Tips impor</string>
+    <string name="platform_configuration_emulator_import_tips_description">Yang perlu kamu tahu sebelum menambahkan game</string>
+    <string name="platform_configuration_emulator_import_tips_gamenative_title">Ekspor dulu game kamu dari GameNative</string>
+    <string name="platform_configuration_emulator_import_tips_gamenative_description">Papaya menemukan game GameNative kamu lewat file ekspor kecil yang dibuat GameNative untuk setiap game.\n\nSemua game (direkomendasikan): Di GameNative, buka [Settings] > [Interface] > [Frontend Sync] dan pilih folder untuk setiap toko yang kamu pakai (Steam, Epic Games, GOG). Setelah itu, GameNative akan otomatis memperbarui file untuk setiap game yang terpasang di folder tersebut.\n\nGame satuan: Buka menu game di GameNative dan pilih [Export for frontend].\n\nDi langkah berikutnya, tambahkan folder yang berisi file .steam, .epic, dan .gog hasil ekspor.</string>
+    <string name="platform_configuration_emulator_import_tips_droiddeck_title">Ekspor dulu game kamu dari DroidDeck</string>
+    <string name="platform_configuration_emulator_import_tips_droiddeck_description">Papaya menemukan game DroidDeck kamu lewat file game kecil yang dibuat DroidDeck untuk setiap game.\n\nSemua game (direkomendasikan): Di DroidDeck, buka [Library], ketuk [Frontend files] di bagian atas, lalu pilih [Sync all game files to folder]. Pilih folder, dan DroidDeck akan otomatis memperbarui file untuk setiap game di dalamnya.\n\nGame satuan: Buka game di DroidDeck, ketuk [Shortcut], lalu pilih [Export game file].\n\nDi langkah berikutnya, tambahkan folder yang berisi file .steam, .epic, .gog, .xbox, dan .pcgame hasil ekspor.</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_title">Tambahkan dulu game kamu di ScummVM</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_description">Dari Papaya, ScummVM hanya bisa menjalankan game yang sudah kamu tambahkan di aplikasi ScummVM.\n\n1. Di ScummVM, ketuk [Add Game] dan pilih folder setiap game.\n2. Buka opsi game di ScummVM dan catat ID-nya, misalnya \"sky\". Kadang ScummVM menambahkan angka, misalnya \"sky-1\". Selalu gunakan ID yang persis seperti di aplikasi.\n3. Di folder game kamu, buat file teks dengan nama game dan ekstensi .scummvm, misalnya \"Beneath a Steel Sky.scummvm\", yang hanya berisi ID tersebut.\n\nDi langkah berikutnya, tambahkan folder yang berisi file .scummvm kamu.</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_retroarch_title">Buat file .scummvm untuk setiap game</string>
+    <string name="platform_configuration_emulator_import_tips_scummvm_retroarch_description">Core ScummVM menjalankan game lewat file .scummvm kecil.\n\nSimpan setiap game di foldernya sendiri. Di setiap folder game, buat file teks dengan ekstensi .scummvm yang hanya berisi nama pendek game, misalnya \"sky.scummvm\" yang berisi \"sky\". Nama pendeknya bisa kamu temukan di daftar kompatibilitas di scummvm.org.\n\nDi langkah berikutnya, tambahkan folder yang berisi folder-folder game kamu.</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_title">Pasang dulu game kamu di Vita3K</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_description">Dari Papaya, Vita3K hanya bisa menjalankan game yang sudah terpasang di aplikasi Vita3K.\n\n1. Pasang game kamu di Vita3K dan pastikan game bisa berjalan di sana.\n2. Catat Title ID setiap game dari daftar game Vita3K, misalnya \"PCSF00007\".\n3. Buat file teks dengan nama game dan ekstensi .psvita, misalnya \"WipEout 2048.psvita\", yang hanya berisi Title ID tersebut.\n\nTips: File .psvita siap pakai untuk sebagian besar game tersedia di bagian \"Vita3K frontend support\" pada wiki Retroid Pocket 5 di GitHub.\n\nDi langkah berikutnya, tambahkan folder yang berisi file .psvita kamu.</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_folder_title">Atau: Tambahkan langsung folder game Vita3K kamu</string>
+    <string name="platform_configuration_emulator_import_tips_vita3k_folder_description">Selain lewat file .psvita, Papaya juga bisa langsung membaca game yang terpasang di Vita3K, asalkan Vita3K menyimpannya di folder yang bisa kamu akses.\n\n1. Di Vita3K, buka [Settings] > [Emulator] > [Emulated System Storage Folder] dan pilih folder di penyimpanan perangkatmu, misalnya \"Vita3K\". Kalau kamu sudah pernah memasang game, pindahkan data Vita3K yang ada ke folder baru secara manual.\n2. Pasang game kamu di Vita3K. Setiap game akan punya folder sendiri dengan nama sesuai Title ID-nya, berisi file eboot.bin.\n\nDi langkah berikutnya, tambahkan folder \"ux0/app\" di dalam folder penyimpanan yang kamu pilih.</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_cmod_title">Ekspor dulu pintasan Winlator kamu</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_cmod_description">Papaya menjalankan game lewat pintasan yang kamu buat di Winlator.\n\n1. Opsional: Di Winlator, buka [Settings] dan atur [Frontend Export Path] ke folder yang ingin kamu pakai. Secara bawaan, pintasan diekspor ke \"Downloads/Winlator/Frontend\".\n2. Buka [Shortcuts], buka menu pintasan game, lalu pilih [Export for Frontend]. Ulangi untuk setiap game.\n\nDi langkah berikutnya, tambahkan folder yang berisi file .desktop hasil ekspor.</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_ludashi_title">Ekspor dulu pintasan Winlator kamu</string>
+    <string name="platform_configuration_emulator_import_tips_winlator_ludashi_description">Papaya menjalankan game lewat pintasan yang kamu buat di Winlator Ludashi.\n\n1. Opsional: Di Winlator Ludashi, buka [Settings] dan atur [Shortcut Export Path] ke folder yang ingin kamu pakai. Secara bawaan, pintasan diekspor ke \"Winlator/Shortcuts\" di penyimpanan perangkatmu.\n2. Buka [Shortcuts], buka menu pintasan game, lalu pilih [Export]. Ulangi untuk setiap game.\n\nDi langkah berikutnya, tambahkan folder yang berisi file .desktop hasil ekspor.</string>
+    <string name="platform_configuration_emulator_import_tips_bannerhub_title">Ekspor dulu game kamu dari BannerHub</string>
+    <string name="platform_configuration_emulator_import_tips_bannerhub_description">Papaya menemukan game BannerHub kamu lewat file game kecil yang bisa dibuat BannerHub untuk setiap game.\n\n1. Di BannerHub, buka menu game, masuk ke pengaturan game PC-nya, lalu pilih [Frontend Export].\n2. Pilih [ES-DE] sebagai frontend. BannerHub menyimpan file ke \"Downloads/bannerhub/frontend/ES-DE\". Ulangi untuk setiap game.\n\nDi langkah berikutnya, tambahkan folder ini. Game dari katalog Steam membutuhkan varian \"Steam game\" dari BannerHub, sedangkan game yang diimpor membutuhkan varian \"Local game\".</string>
+    <string name="platform_configuration_emulator_import_tips_gamehub_lite_title">Buat file untuk setiap game</string>
+    <string name="platform_configuration_emulator_import_tips_gamehub_lite_description">GameHub Lite tidak bisa mengekspor game untuk launcher lain, jadi kamu perlu membuat file teks kecil untuk setiap game yang hanya berisi ID-nya.\n\nGame Steam: Buat file seperti \"Broforce.steamappid\" yang berisi Steam app ID game tersebut, misalnya \"274190\". ID-nya bisa kamu temukan di URL halaman game di toko Steam.\n\nGame lokal: GameHub Lite menampilkan ID setiap game lokal dan kamu bisa menyalinnya. Buat file seperti \"My Game.localgameid\" yang berisi ID ini.\n\nPastikan file tidak berisi spasi atau baris baru tambahan. Di langkah berikutnya, tambahkan folder yang berisi file-file ini.</string>
 
     <!-- Platform configuration - Folders selection step -->
     <string name="platform_configuration_folders_selection_title">Folder</string>
@@ -554,6 +584,8 @@
     <!-- Settings - Appearance - Apps - App icon -->
     <string name="settings_appearance_app_icon_menu_title">Tampilan ikon aplikasi</string>
     <string name="settings_appearance_app_icon_preview_label">Pratinjau</string>
+    <string name="settings_appearance_app_icon_preview_adaptive_label">Adaptif</string>
+    <string name="settings_appearance_app_icon_preview_non_adaptive_label">Non-adaptif</string>
     <string name="settings_appearance_app_icon_setting_shape_title">Bentuk ikon</string>
     <string name="settings_appearance_app_icon_setting_shape_option_circle">Lingkaran</string>
     <string name="settings_appearance_app_icon_setting_shape_option_square">Persegi</string>
@@ -565,6 +597,7 @@
     <string name="settings_appearance_app_icon_setting_shape_option_pixel_circle">Lingkaran piksel</string>
     <string name="settings_appearance_app_icon_setting_glass_background_title">Latar belakang kaca</string>
     <string name="settings_appearance_app_icon_setting_themed_title">Ikon bertema</string>
+    <string name="settings_appearance_app_icon_setting_non_adaptive_shape_title">Tambahkan bentuk ke ikon non-adaptif</string>
 
     <!-- Settings - Appearance - General -->
     <string name="settings_appearance_general_menu_title">@string/settings_appearance_menu_menu_option_general</string>
@@ -612,9 +645,36 @@
     <string name="settings_appearance_general_setting_game_cover_aspect_ratio_option_adaptive">Adaptif</string>
     <string name="settings_appearance_general_setting_display_system_navigation_bar_title">Tampilkan bilah navigasi sistem</string>
     <string name="settings_appearance_general_setting_recents_section_title">Tampilkan bagian \"Terbaru\"</string>
-    <string name="settings_appearance_general_setting_game_backgrounds_title">Tampilkan latar belakang game</string>
-    <string name="settings_appearance_general_setting_platform_backgrounds_title">Tampilkan latar belakang platform</string>
+    <string name="settings_appearance_general_setting_game_backgrounds_title">Latar belakang game</string>
+    <string name="settings_appearance_general_setting_platform_backgrounds_title">Latar belakang platform</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_dimmed">Diredupkan</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_not_dimmed">Tidak diredupkan</string>
+    <string name="settings_appearance_general_setting_backgrounds_option_disabled">Nonaktif</string>
     <string name="settings_appearance_general_setting_favourites_section_title">Tampilkan bagian \"Favorit\"</string>
+
+    <!-- Settings - Sounds -->
+    <string name="settings_sounds_menu_title">@string/settings_appearance_general_setting_audio_feedback_title</string>
+    <string name="settings_sounds_setting_enabled_title">Aktifkan suara</string>
+    <string name="settings_sounds_effects_title">Efek suara</string>
+    <string name="settings_sounds_effect_navigation_title">Navigasi</string>
+    <string name="settings_sounds_effect_select_title">Pilih</string>
+    <string name="settings_sounds_effect_back_title">Kembali</string>
+    <string name="settings_sounds_effect_launch_title">Jalankan</string>
+    <string name="settings_sounds_effect_warning_title">Peringatan</string>
+    <string name="settings_sounds_effect_background_title">Suara latar</string>
+    <string name="settings_sounds_effect_option_default">Bawaan</string>
+    <string name="settings_sounds_effect_option_none">Tidak ada</string>
+
+    <!-- Settings - Sounds - Sound effect -->
+    <string name="settings_sound_effect_setting_play_title">Putar suara</string>
+    <string name="settings_sound_effect_setting_volume_title">Volume</string>
+    <string name="settings_sound_effect_sound_title">Suara</string>
+    <string name="settings_sound_effect_setting_default_sound_title">Suara bawaan</string>
+    <string name="settings_sound_effect_setting_no_sound_title">Tanpa suara</string>
+    <string name="settings_sound_effect_setting_custom_sound_title">Pilih file suara</string>
+    <string name="settings_sound_effect_duration">%1$.1f s</string> <!-- Duration in seconds: "0.4 s" -->
+    <string name="settings_sound_effect_error_too_large">File yang dipilih terlalu besar (maks. %1$d MB). Pilih file lain.</string>
+    <string name="settings_sound_effect_error_not_playable">File yang dipilih tidak bisa diputar. Pilih file lain.</string>
 
     <!-- Settings - Appearance - Layout-->
     <string name="settings_appearance_layout_menu_theme_title">Tema</string>
@@ -624,6 +684,7 @@
     <string name="settings_appearance_layout_menu_gallery_type_controller">Controller</string>
     <string name="settings_appearance_layout_menu_gallery_general_title">Umum</string>
     <string name="settings_appearance_layout_menu_gallery_general_auto_hide_toolbar">Tampilkan bilah tab hanya saat berinteraksi</string>
+    <string name="settings_appearance_layout_menu_gallery_general_display_sorting">Tampilkan opsi pengurutan</string>
     <string name="settings_appearance_layout_menu_gallery_layout_title">Tata letak</string>
     <string name="settings_appearance_layout_menu_option_theme_type_layout_carousel">Carousel</string>
     <string name="settings_appearance_layout_menu_option_theme_type_layout_grid">Grid</string>
@@ -662,6 +723,8 @@
     <string name="settings_appearance_background_animation_stars">Bintang</string>
     <string name="settings_appearance_background_animation_waves">Gelombang</string>
     <string name="settings_appearance_background_animation_sparkles">Kilauan</string>
+    <string name="settings_appearance_background_animation_symbols">Simbol</string>
+    <string name="settings_appearance_background_animation_platforms">Platform</string>
     <string name="settings_appearance_background_image_key_hint_delete">Hapus</string>
     <string name="settings_appearance_background_delete_image_dialog_title">Hapus gambar ini?</string>
     <string name="settings_appearance_background_delete_image_dialog_text">Gambar ini hanya akan dihapus dari Papaya. Gambar asli di perangkatmu tidak akan tersentuh.</string>
@@ -725,6 +788,7 @@
     <string name="settings_scrapers_content_description_move_down">@string/settings_platforms_content_description_move_down</string>
     <string name="settings_scrapers_label_disabled">Nonaktif</string>
     <string name="settings_scrapers_label_missing_api_key">Butuh API key</string>
+    <string name="settings_scrapers_label_missing_account">Butuh akun</string>
 
     <!-- Settings - Scraper options -->
     <string name="settings_scraper_options_title">Pengaturan %1$s</string>
@@ -733,7 +797,10 @@
     <string name="settings_scraper_options_setting_tgdb_fetch_fanart_as_background_label">Ambil fanart sebagai latar belakang game</string>
     <string name="settings_scraper_options_setting_igdb_fetch_screenshots_as_background_label">Ambil screenshot sebagai latar belakang game jika tidak ada artwork</string>
     <string name="settings_scraper_options_setting_sgdb_fetch_heroes_as_background_label">Ambil gambar hero sebagai latar belakang game</string>
+    <string name="settings_scraper_options_setting_screenscraper_fetch_fanart_as_background_label">@string/settings_scraper_options_setting_tgdb_fetch_fanart_as_background_label</string>
+    <string name="settings_scraper_options_setting_iidb_fetch_heroes_as_background_label">@string/settings_scraper_options_setting_sgdb_fetch_heroes_as_background_label</string>
     <string name="settings_scraper_options_setting_api_key_label">API key pribadi</string>
+    <string name="settings_scraper_options_setting_account_label">Akun</string>
     <string name="settings_scraper_options_setting_api_key_value_not_set">Belum diatur</string>
     <string name="settings_scraper_options_setting_website_label">Buka %1$s di browser</string>
     <string name="settings_scraper_options_setting_cover_aspect_ratio_label">Rasio aspek sampul</string>
@@ -742,6 +809,7 @@
     <string name="settings_scraper_options_setting_cover_type_option_any">Apa saja</string>
     <string name="settings_scraper_options_setting_cover_type_option_static">Statis</string>
     <string name="settings_scraper_options_setting_cover_type_option_animated">Animasi</string>
+    <string name="settings_scraper_options_setting_iidb_cover_type_option_icon">Ikon</string>
 
     <!-- Settings - Scraper API key -->
     <string name="settings_scraper_api_key_title">API key %1$s</string>
@@ -753,6 +821,14 @@
     <string name="settings_scraper_api_key_test_failure_no_internet_connection_label">⚠️ Tidak ada koneksi internet. Key kamu berhasil disimpan, tetapi tidak dapat diverifikasi.</string>
     <string name="settings_scraper_api_key_test_failure_unrelated_connection_label">⚠️ Permintaan uji gagal karena alasan lain. Key kamu berhasil disimpan, tetapi tidak dapat diverifikasi.</string>
     <string name="settings_scraper_api_key_test_failure_wrong_credentials_label">❌ Permintaan uji gagal. Key yang dimasukkan sepertinya tidak valid. Pastikan tidak ada karakter yang terlewat. Key yang dimasukkan tetap disimpan.</string>
+    <string name="settings_scraper_account_title">Akun %1$s</string>
+    <string name="settings_scraper_account_username_hint">Nama pengguna</string>
+    <string name="settings_scraper_account_password_hint">Kata sandi</string>
+    <string name="settings_scraper_account_test_idle_label">Setelah disimpan, kamu akan melihat di sini apakah data login kamu valid.</string>
+    <string name="settings_scraper_account_test_success_label">✅ Login berhasil! Data akun kamu valid dan berhasil disimpan.</string>
+    <string name="settings_scraper_account_test_failure_wrong_credentials_label">❌ Login gagal. Cek lagi nama pengguna dan kata sandi kamu. Data yang dimasukkan tetap disimpan.</string>
+    <string name="settings_scraper_account_test_failure_no_internet_connection_label">⚠️ Tidak ada koneksi internet. Data akun kamu berhasil disimpan, tapi belum bisa diverifikasi.</string>
+    <string name="settings_scraper_account_test_failure_unrelated_connection_label">⚠️ Permintaan uji gagal karena alasan lain. Data akun kamu berhasil disimpan, tapi belum bisa diverifikasi.</string>
 
     <!-- Settings - Custom emulator apps -->
     <string name="settings_custom_emulator_apps_title">Konfigurasi emulator kustom</string>
@@ -907,7 +983,7 @@
     <string name="settings_privacy_policy_section_processed_data_title">Data pribadi yang diproses</string>
     <string name="settings_privacy_policy_section_processed_data_text">Papaya memproses informasi tentang aplikasi yang terpasang di perangkatmu. Selain itu, jika kamu secara eksplisit memberi Papaya akses ke folder tertentu di perangkatmu, Papaya juga akan memproses metadata file yang ada di dalam folder tersebut (nama file, nama folder).</string>
     <string name="settings_privacy_policy_section_data_usage_title">Bagaimana datamu digunakan</string>
-    <string name="settings_privacy_policy_section_data_usage_text">Papaya menggunakan informasi tentang aplikasi yang terpasang di perangkatmu hanya untuk menampilkan daftar aplikasi di layar utama dan untuk memandumu saat menyiapkan pintasan ke game di dalam aplikasi tersebut (memilih aplikasi terpasang secara otomatis). Data ini tidak dibagikan kepada pihak ketiga mana pun dan hanya disimpan secara lokal di perangkatmu.&lt;br&gt;&lt;br&gt;Metadata file dari folder tertentu yang secara eksplisit kamu izinkan untuk diakses Papaya, digunakan untuk melengkapi pintasan ke game di aplikasi lain: Nama file atau nama folder mungkin dikirim ke &lt;a href="https://api.igdb.com/"&gt;api.igdb.com&lt;/a&gt;, &lt;a href="https://thegamesdb.net/"&gt;thegamesdb.net&lt;/a&gt;, &lt;a href="https://steamgriddb.com/"&gt;steamgriddb.com&lt;/a&gt; dan/atau &lt;a href="https://rawg.io/"&gt;rawg.io&lt;/a&gt; untuk mendapatkan detail lebih lanjut tentang pintasan game tersebut. Detail tersebut mencakup gambar sampul, tanggal rilis, genre, dll. Data tambahan ini juga hanya digunakan untuk ditampilkan di layar utamamu. Perlu diketahui bahwa metadata file ini mungkin hanya dibagikan kepada salah satu dari empat layanan yang disebutkan di atas.</string>
+    <string name="settings_privacy_policy_section_data_usage_text">Papaya menggunakan informasi tentang aplikasi yang terpasang di perangkatmu hanya untuk menampilkan daftar aplikasi di layar utama dan untuk memandumu saat menyiapkan pintasan ke game di dalam aplikasi tersebut (memilih aplikasi terpasang secara otomatis). Data ini tidak dibagikan kepada pihak ketiga mana pun dan hanya disimpan secara lokal di perangkatmu.&lt;br&gt;&lt;br&gt;Metadata file dari folder tertentu yang secara eksplisit kamu izinkan untuk diakses Papaya, digunakan untuk melengkapi pintasan ke game di aplikasi lain: Nama file atau nama folder mungkin dikirim ke &lt;a href="https://api.igdb.com/"&gt;api.igdb.com&lt;/a&gt;, &lt;a href="https://thegamesdb.net/"&gt;thegamesdb.net&lt;/a&gt;, &lt;a href="https://steamgriddb.com/"&gt;steamgriddb.com&lt;/a&gt;, &lt;a href="https://rawg.io/"&gt;rawg.io&lt;/a&gt;, &lt;a href="https://www.screenscraper.fr/"&gt;screenscraper.fr&lt;/a&gt; dan/atau &lt;a href="https://iidb.iisu.network/"&gt;iidb.iisu.network&lt;/a&gt; untuk mendapatkan detail lebih lanjut tentang pintasan game tersebut. Detail tersebut mencakup gambar sampul, tanggal rilis, genre, dll. Data tambahan ini juga hanya digunakan untuk ditampilkan di layar utamamu. Perlu diketahui bahwa metadata file ini mungkin hanya dibagikan kepada salah satu layanan yang disebutkan di atas.</string>
     <string name="settings_privacy_policy_section_managing_data_title">Mengelola data pribadimu</string>
     <string name="settings_privacy_policy_section_managing_data_text">Papaya menyimpan data pribadimu (aplikasi terpasang, metadata file) di perangkatmu. Kamu bisa menghapus semua data pribadimu melalui menu pengaturan aplikasi Android: Tekan lama ikon aplikasi Papaya, pilih \"Info aplikasi\", ketuk \"Penyimpanan &amp; cache\", lalu \"Hapus penyimpanan\". Catatan: Mencopot aplikasi belum tentu menghapus data pribadimu jika opsi pencadangan diaktifkan.</string>
     <string name="settings_privacy_policy_section_contact_title">Kontak</string>
@@ -921,6 +997,8 @@
     <string name="settings_about_section_attribution_tgdb">&lt;a href="https://thegamesdb.net/"&gt;thegamesdb.net&lt;/a&gt;: Memperkaya koleksi game kamu dengan sampul yang indah dan detail lainnya</string>
     <string name="settings_about_section_attribution_sgdb">&lt;a href="https://steamgriddb.com/"&gt;steamgriddb.com&lt;/a&gt;: Memperkaya koleksi game kamu dengan sampul yang indah dan detail lainnya</string>
     <string name="settings_about_section_attribution_rawg">&lt;a href="https://rawg.io/"&gt;rawg.io&lt;/a&gt;: Memperkaya koleksi game kamu dengan sampul yang indah dan detail lainnya</string>
+    <string name="settings_about_section_attribution_screenscraper">&lt;a href="https://www.screenscraper.fr/"&gt;screenscraper.fr&lt;/a&gt;: Memperkaya koleksi game kamu dengan sampul yang indah dan detail lainnya</string>
+    <string name="settings_about_section_attribution_iidb">&lt;a href="https://iidb.iisu.network/"&gt;iidb.iisu.network&lt;/a&gt;: Memperkaya koleksi game kamu dengan sampul yang indah dan detail lainnya</string>
     <string name="settings_about_section_attribution_subtitle_translations">Terjemahan</string>
     <string name="settings_about_section_attribution_pt_br">🇧🇷 Bahasa Portugis Brasil oleh &lt;a href="https://github.com/arielamaral"&gt;Ariel&lt;/a&gt;. Muito obrigado! 🙏</string>
     <string name="settings_about_section_attribution_es_419">🌎 Bahasa Spanyol Amerika Latin dan Karibia juga oleh &lt;a href="https://github.com/arielamaral"&gt;Ariel&lt;/a&gt;. ¡Muchas gracias! 🙏</string>
